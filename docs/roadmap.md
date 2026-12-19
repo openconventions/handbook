@@ -50,4 +50,5 @@ project looks the way it does.
 - [ ] Private vulnerability reporting enabled for every repository
 - [ ] Code of conduct with a contact chosen by the owner
 - [ ] Copyright holder line confirmed (`REUSE.toml`)
+- [ ] Emoji style of the project's own pages decided ([decision 0020](decisions/0020-emoji-style.md))
 - [ ] Release v0.1.0 of every base, then organisations switch vendir sources to Git tags
