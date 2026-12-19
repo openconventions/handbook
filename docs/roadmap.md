@@ -44,6 +44,12 @@ project looks the way it does.
    of a design system is not checked; the embedded profile reads `VERSION` from two places and
    does not say where embedded releases are built; `handbook-base` has no `VERSION` file like the
    other bases; titles of own areas cannot be translated.
+   From the review of Example Co: releases of the bases and of organisations carry no licence
+   texts or SPDX data, so a vendored release is not REUSE-compliant on its own; the audit takes a
+   repository's name from its folder, which the declaration per repository should replace. To
+   weigh while designing: own packs (the review judged them over-engineering while `applies_to` is
+   informative) versus packs from third parties, such as a pack for schools that several schools
+   share.
 7. Open: an early pilot. Move one small real handbook onto the bases on a branch, without
    merging, before the catalogue grows; adjust the bases to what the pilot shows.
 
