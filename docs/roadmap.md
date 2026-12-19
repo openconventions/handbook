@@ -35,6 +35,12 @@ project looks the way it does.
    `dist/` through vendir directory sources until the repositories are published; its build is the
    integration test.
 5. Open: independent review of steps 3 and 4, then local commits.
+6. Open: the kit of `handbook-base`. A handbook release today also ships git hooks, agent
+   skills, a repository template (dev shell, vendoring, update-bot configuration), update-bot
+   presets and release scripts; the base so far covers only rules. Design the kit as a part of the
+   base with packs like the rules, built into the organisation's release.
+7. Open: an early pilot. Move one small real handbook onto the bases on a branch, without
+   merging, before the catalogue grows; adjust the bases to what the pilot shows.
 
 ## Phase 2 to 4 in short
 
