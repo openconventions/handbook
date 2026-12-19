@@ -25,3 +25,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0018 | [Private until proven](0018-publication.md) | accepted |
 | 0019 | [Compact rule IDs once before the first release](0019-compact-rule-ids-once.md) | accepted |
 | 0020 | [Emoji style](0020-emoji-style.md) | proposed |
+| 0021 | [One extension model and a kit of components](0021-extension-model-and-kit.md) | accepted |
