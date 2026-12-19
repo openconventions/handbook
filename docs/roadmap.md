@@ -39,6 +39,11 @@ project looks the way it does.
    in this order: `spec/extension-model.md` in `handbook-base`, referenced by every base; own
    packs, own locales and translations, a declaration per repository, own brand platform
    profiles; the kit of components (`component.toml`, delivery `reference` or `scaffold`).
+   Also fix what Example Co found in the bases: `brand.py` does not verify its own vendored base;
+   the required brand variants (symbol, colour, black and white) are not checked; `extensions.md`
+   of a design system is not checked; the embedded profile reads `VERSION` from two places and
+   does not say where embedded releases are built; `handbook-base` has no `VERSION` file like the
+   other bases; titles of own areas cannot be translated.
 7. Open: an early pilot. Move one small real handbook onto the bases on a branch, without
    merging, before the catalogue grows; adjust the bases to what the pilot shows.
 
