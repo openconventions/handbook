@@ -37,7 +37,8 @@ project looks the way it does.
 
 - Phase 2: catalogue v0 from about 42 general rules plus 16 rules with parameters; then the
   one-time compaction of rule IDs with a mapping table
-  ([decision 0019](decisions/0019-compact-rule-ids-once.md)); one handbook tool with switches
+  ([decision 0019](decisions/0019-compact-rule-ids-once.md)); the emoji style as a parameter
+  ([decision 0020](decisions/0020-emoji-style.md)); one handbook tool with switches
   instead of copies; pilots with small organisations first.
 - Phase 3: brand pipeline adopted brand by brand; consumers move to `dist/**` plus `usage`.
 - Phase 4: the vocabulary applied per organisation; products move to their design system one by
