@@ -18,6 +18,11 @@ project management never goes there.
   ([decision 0004](docs/decisions/0004-open-standards.md)).
 - **Pragmatic.** State what must hold, leave how strictly to each organisation; MUST only where
   something is clearly harmful otherwise ([decision 0017](docs/decisions/0017-pragmatism.md)).
+- **Extensible, then general.** Check every concept for assumptions that fit only one field,
+  language or organisation, and above all for whether organisations can extend it in a registered
+  place ([decision 0021](docs/decisions/0021-extension-model-and-kit.md)); add an extension point
+  where best practice and a plausible use call for one, and say so where it would be
+  over-engineering.
 - **Outcomes, not tools.** Requirements name results; GitHub, Nix, vendir, Renovate and Terrazzo
   are the reference implementation ([decision 0005](docs/decisions/0005-reference-implementation.md)).
 - **Consistent across bases.** Own additions use `X-`/`x-`; schemas are versioned contracts with
