@@ -7,7 +7,7 @@ project looks the way it does.
 | Phase | Content | Gate | Status (2026-12-19) |
 | --- | --- | --- | --- |
 | 0 | Decisions, converter spike | Decisions taken, converter chosen, organisation created | done |
-| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | in progress |
+| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | in progress (steps 1–3 done) |
 | 2 | Handbook: one tool, catalogue v0, pilots | Pilot organisation with unchanged `dist/` layout; consumers see only a minor update | open |
 | 3 | Brand: pipeline, migration per brand | Pilot brand builds byte-identical; consumer update pull requests green | open |
 | 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | open |
@@ -19,14 +19,17 @@ project looks the way it does.
 2. Done: specification 0.1.0 and schemas v1 of the three bases; examples in the specification are
    validated against their schemas offline (`scripts/validate_examples.py`); independent review
    with all major findings fixed.
-3. In progress: core tooling.
-   - `handbook-base/tools/oc_release.py`: release manifest, `SHA256SUMS`, offline verification,
-     deterministic ZIP (done, shared by all bases through `external/handbook-base/`).
-   - `handbook-base/tools/handbook.py`: `check`, `build`, `audit`; a seed catalogue of about eight
-     rules in English and German; the base's own `dist/`.
-   - `brand-base/tools/brand.py`: `check`, `build` with the platform profile `profiles/web-2026.json`.
-   - `design-system-base/tools/ds.py`: `check`, `build` with Terrazzo, contrast per permutation,
-     flat values, catalogue page.
+3. Done: core tooling, each with tests, its own `dist/` release and several independent review
+   rounds.
+   - `handbook-base`: `tools/oc_release.py` (manifest, `SHA256SUMS`, offline verification,
+     refusal to replace foreign folders; vendored into the other bases with a checksum drift
+     check), `tools/handbook.py` (`check`, `build`, `audit` with a conformance report) and a seed
+     catalogue of nine rules in English and German.
+   - `brand-base`: `tools/brand.py` (`check`, `build`) with the platform profile
+     `profiles/web-2026.json`; shipped SVGs are re-serialised and may fetch nothing.
+   - `design-system-base`: `tools/ds.py` (`check`, `build`, `install`) with Terrazzo 2.11.0,
+     contrast in every permutation, brand tokens only from verified brand releases, CSS switchable
+     by attribute and system setting, flat values and a catalogue page.
 4. Open: Example Co in `examples/` (handbook profile, brand with a sub-brand, design system with
    light, dark and high contrast, a website with the embedded profile), consuming the bases'
    `dist/` through vendir directory sources until the repositories are published; its build is the
