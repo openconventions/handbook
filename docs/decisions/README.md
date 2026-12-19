@@ -26,3 +26,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0019 | [Compact rule IDs once before the first release](0019-compact-rule-ids-once.md) | accepted |
 | 0020 | [Emoji style](0020-emoji-style.md) | proposed |
 | 0021 | [One extension model and a kit of components](0021-extension-model-and-kit.md) | accepted |
+| 0022 | [Extension points in detail](0022-extension-points-in-detail.md) | accepted |
