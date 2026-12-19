@@ -1,0 +1,25 @@
+# Decisions
+
+Decisions about Open Conventions as a whole, in the minimal [MADR 4.0](https://adr.github.io/madr/)
+format. A decision is never edited to say something else; a new decision supersedes it.
+
+| # | Decision | Status |
+| --- | --- | --- |
+| 0001 | [Name and organisation](0001-name-and-organisation.md) | accepted |
+| 0002 | [Repositories](0002-repositories.md) | accepted |
+| 0003 | [Licences](0003-licences.md) | accepted |
+| 0004 | [Build on open standards](0004-open-standards.md) | accepted |
+| 0005 | [Tools are a reference, not a requirement](0005-reference-implementation.md) | accepted |
+| 0006 | [Deviation levels](0006-deviation-levels.md) | accepted |
+| 0007 | [New rules and versions](0007-new-rules-and-versions.md) | accepted |
+| 0008 | [Own rules and names](0008-own-names.md) | accepted |
+| 0009 | [Rule format and languages](0009-rule-format-and-languages.md) | accepted |
+| 0010 | [Agent permissions](0010-agent-permissions.md) | accepted |
+| 0011 | [Real data and private material](0011-data-and-private-material.md) | accepted |
+| 0012 | [Update bot](0012-update-bot.md) | accepted |
+| 0013 | [Brand base](0013-brand-base.md) | accepted |
+| 0014 | [Design-system base](0014-design-system-base.md) | accepted |
+| 0015 | [Token converter](0015-token-converter.md) | accepted |
+| 0016 | [Upstream tools or own code](0016-upstream-or-own-tooling.md) | accepted |
+| 0017 | [Pragmatic rules](0017-pragmatism.md) | accepted |
+| 0018 | [Private until proven](0018-publication.md) | accepted |
