@@ -23,3 +23,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0016 | [Upstream tools or own code](0016-upstream-or-own-tooling.md) | accepted |
 | 0017 | [Pragmatic rules](0017-pragmatism.md) | accepted |
 | 0018 | [Private until proven](0018-publication.md) | accepted |
+| 0019 | [Compact rule IDs once before the first release](0019-compact-rule-ids-once.md) | accepted |

@@ -9,4 +9,4 @@ All notable changes to this repository are documented here. The format follows
 ### Added
 
 - Repository scaffold: dev shell, check gate, licences (REUSE), agent instructions.
-- Decisions 0001 to 0018 (MADR), the roadmap and the working agreements for agents.
+- Decisions 0001 to 0019 (MADR), the roadmap and the working agreements for agents.
