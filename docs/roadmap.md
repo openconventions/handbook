@@ -7,7 +7,7 @@ project looks the way it does.
 | Phase | Content | Gate | Status (2026-12-19) |
 | --- | --- | --- | --- |
 | 0 | Decisions, converter spike | Decisions taken, converter chosen, organisation created | done |
-| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | in progress (steps 1–3 done) |
+| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | in progress (steps 1–5 done; extension model, kit and pilot open) |
 | 2 | Handbook: one tool, catalogue v0, pilots | Pilot organisation with unchanged `dist/` layout; consumers see only a minor update | open |
 | 3 | Brand: pipeline, migration per brand | Pilot brand builds byte-identical; consumer update pull requests green | open |
 | 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | open |
@@ -30,11 +30,11 @@ project looks the way it does.
    - `design-system-base`: `tools/ds.py` (`check`, `build`, `install`) with Terrazzo 2.11.0,
      contrast in every permutation, brand tokens only from verified brand releases, CSS switchable
      by attribute and system setting, flat values and a catalogue page.
-4. Open: Example Co in `examples/` (handbook profile, brand with a sub-brand, design system with
-   light, dark and high contrast, a website with the embedded profile), consuming the bases'
-   `dist/` through vendir directory sources until the repositories are published; its build is the
-   integration test.
-5. Open: independent review of steps 3 and 4, then local commits.
+4. Done: Example Co in `examples/` with six repositories (handbook, brand, sub-brand, design
+   system, a website with the embedded profile, an app with the separate releases), vendored
+   through vendir directory sources; its build is the integration test, offline once Terrazzo is
+   installed.
+5. Done: independent reviews of steps 3 and 4, all findings fixed, local commits.
 6. Open: the extension model and the kit ([decision 0021](decisions/0021-extension-model-and-kit.md)),
    in this order: `spec/extension-model.md` in `handbook-base`, referenced by every base; own
    packs, own locales and translations, a declaration per repository, own brand platform
