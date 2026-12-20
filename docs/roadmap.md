@@ -61,6 +61,7 @@ project looks the way it does.
    platform independence (without Nix, macOS and Windows, GitLab or Forgejo). Then the fixes.
 6d. In progress: the fixes from the [overall review of 2026-12-20](reviews/2026-12-20-overall-review.md)
    (items G1–G9, H1–H7, B1–B5, D1–D6, P1–P2).
+6e. In progress: the repository `common` ([decision 0026](decisions/0026-common-repository.md)).
 7. Open: an early pilot. Move one small real handbook onto the bases on a branch, without
    merging, before the catalogue grows; adjust the bases to what the pilot shows. A fresh agent
    that gets only the adoption skill runs it.
