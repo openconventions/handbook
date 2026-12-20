@@ -69,6 +69,18 @@ project looks the way it does.
 - Phase 4: the vocabulary applied per organisation; products move to their design system one by
   one with a drift test.
 
+## Open before phase 2
+
+- The gate of phase 2 says "unchanged `dist/` layout; consumers see only a minor update". Both
+  pilots showed that moving an organisation's handbook onto the bases is a major for its consumers
+  (new area file names, `X-` rule IDs, `repository.toml`, `apply`). Proposed gate: one organisation
+  moved, all its repositories audit green, the move documented as one major with migration notes.
+  Decision by the owner pending.
+- Catalogue v0 starts from the rule set the owner's organisations share (listed in
+  `../_private/migration-plan.md`), the pilots' mapping tables and decision
+  [0025](decisions/0025-audience-language-and-field-packs.md) (field packs `governance` and
+  `publishing`, field-neutral wording).
+
 ## Phase 5 checklist
 
 - [ ] Repositories public, GitHub Pages for schemas and documentation (Astro Starlight)

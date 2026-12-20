@@ -41,6 +41,29 @@ project management never goes there.
 - **The owner decides** publishing, pushing, tagging and anything with outside effect; commit only
   on the owner's instruction.
 
+## Working across the repositories
+
+- **Dependency order**: `common` → `handbook-base`, `brand-base`, `design-system-base` →
+  `examples`. After a change in `common`: commit it, run `vendir sync` and `scripts/build` in
+  every base, run their gates, commit them, then re-sync and rebuild Example Co (`scripts/sync`,
+  `scripts/build`) and run its gate. A base's gate fails while `common` has uncommitted changes,
+  because it compares `external/common` with `../common/dist`.
+- **Gates**: decide on the real exit code of `nix develop path:$PWD --command scripts/check`,
+  never on the last line of piped output. Run heavy gates one at a time.
+- **Commits**: signed, after `gitleaks git --staged --redact --no-banner`, only on the owner's
+  instruction; in the owner's organisation repositories check the author identity first.
+- **Reviews**: a fresh agent with the `review-findings` skill and the code, not the conclusion;
+  security-relevant parts (SVG and office safety, the check runner, resolver sources) get a
+  targeted re-review after fixes; stop when only edge cases of a documented threat model remain,
+  and write that threat model into the specification.
+- **Pilots** run on branches `wip/open-conventions-pilot` in worktrees
+  `<repo>/.claude/worktrees/open-conventions-pilot`, committed locally, never merged; their reports
+  live outside the repositories (`../_private/`), a neutral summary in `docs/reviews/`.
+- **New repositories**: `scripts/scaffold.py <root> <repo>` writes the shared scaffold for one
+  named repository; compare the result with an existing repository, which may have moved on.
+- **The concept document** on claude.ai is the history up to decision 0016; this repository's
+  decisions and roadmap are authoritative.
+
 ## Later
 
 Once `handbook-base` can build handbooks, this repository becomes a profile (`handbook.toml`)
