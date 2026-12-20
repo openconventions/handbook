@@ -53,6 +53,12 @@ project looks the way it does.
 6b. Open: the adoption layer for agents ([decision 0024](decisions/0024-agents-first-adoption.md)):
    the skill `adopt-open-conventions`, `init` in every tool, uniform `--json` findings with hints,
    READMEs with the minimal path first.
+6c. Open, decided 2026-12-20: a feature freeze until the pilot (no new extension points), then
+   one overall review from four sides in parallel: adoption dry runs by fresh agents that get only
+   the adoption skill (a fictional software company and a fictional association); an editorial
+   review for people (readability, one terminology across the bases); an update exercise (0.1 to
+   0.2 with a breaking change and its migration) together with conformance to the open standards;
+   platform independence (without Nix, macOS and Windows, GitLab or Forgejo). Then the fixes.
 7. Open: an early pilot. Move one small real handbook onto the bases on a branch, without
    merging, before the catalogue grows; adjust the bases to what the pilot shows. A fresh agent
    that gets only the adoption skill runs it.
