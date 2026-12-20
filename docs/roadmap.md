@@ -50,8 +50,12 @@ project looks the way it does.
    weigh while designing: own packs (the review judged them over-engineering while `applies_to` is
    informative) versus packs from third parties, such as a pack for schools that several schools
    share.
+6b. Open: the adoption layer for agents ([decision 0024](decisions/0024-agents-first-adoption.md)):
+   the skill `adopt-open-conventions`, `init` in every tool, uniform `--json` findings with hints,
+   READMEs with the minimal path first.
 7. Open: an early pilot. Move one small real handbook onto the bases on a branch, without
-   merging, before the catalogue grows; adjust the bases to what the pilot shows.
+   merging, before the catalogue grows; adjust the bases to what the pilot shows. A fresh agent
+   that gets only the adoption skill runs it.
 
 ## Phase 2 to 4 in short
 

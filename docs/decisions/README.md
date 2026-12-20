@@ -28,3 +28,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0021 | [One extension model and a kit of components](0021-extension-model-and-kit.md) | accepted |
 | 0022 | [Extension points in detail](0022-extension-points-in-detail.md) | accepted |
 | 0023 | [Licences of organisation texts and of the kit](0023-licences-of-organisation-texts-and-kit.md) | accepted |
+| 0024 | [Adoption by agents first](0024-agents-first-adoption.md) | accepted |
