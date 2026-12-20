@@ -82,8 +82,13 @@ Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-referenc
    ([decision 0030](decisions/0030-no-inheritance-between-handbooks.md)).
 6. In progress: the second organisation moves (English, a product with a brand consumer), on
    branches with reviews.
-7. Open: the points of the first move left for later (amendments in the core, amendments for some
-   repository kinds, deny rules for host commands, checks of platform settings and of references).
+7. In progress: the contracts before the first release
+   ([decision 0031](decisions/0031-contracts-before-the-first-release.md)): amendments as files on
+   every rule and visible in the core, explanations in `repository.toml`, schema clean-up, unused
+   concepts removed, the owner's habits as parameters; then both moves updated once.
+8. Open: before publication, the specification split from tool documentation, shared code in
+   `common` with the handbook tool as a package, the kit under CC0-1.0; still open from the first
+   move: deny rules for host commands, checks of platform settings and of references.
 
 ## Phase 3 and 4 in short
 
@@ -98,4 +103,6 @@ Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-referenc
 - [ ] Code of conduct with a contact chosen by the owner
 - [ ] Copyright holder line confirmed (`REUSE.toml`)
 - [ ] Emoji style of the project's own pages decided ([decision 0020](decisions/0020-emoji-style.md))
+- [ ] An adopter outside the owner's stack (no Nix, not the owner's agent, preferably not
+  software) green ([decision 0031](decisions/0031-contracts-before-the-first-release.md))
 - [ ] Release v0.1.0 of every base, then organisations switch vendir sources to Git tags
