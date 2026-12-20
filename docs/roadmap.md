@@ -74,9 +74,16 @@ Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-referenc
    preset, and the core check `no-secret-files`.
 3. Done (2026-12-20): two independent reviews and a targeted re-review, every finding fixed;
    Example Co green.
-4. Open: the first organisation moves onto the bases (a small English-language one, on branches;
-   the owner's answers to its pilot questions are in).
-5. Open: decide on inheritance between handbooks from the copies that remain after the move.
+4. Done on branches (2026-12-20): the first organisation moved onto the bases, with two reviews and
+   their fixes ([first move](reviews/2026-12-20-first-move.md)); of about 60 own rules 3 remain,
+   with 17 amendments. The gate is reached once the owner has tagged handbook-base, merged and
+   tagged the organisation's handbook and moved its other repositories onto that tag.
+5. Done (2026-12-20): no inheritance between handbooks
+   ([decision 0030](decisions/0030-no-inheritance-between-handbooks.md)).
+7. In progress: the second organisation moves (English, a product with a brand consumer), on
+   branches with reviews.
+6. Open: the points of the first move left for later (amendments in the core, amendments for some
+   repository kinds, deny rules for host commands, checks of platform settings and of references).
 
 ## Phase 3 and 4 in short
 

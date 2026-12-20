@@ -34,3 +34,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0027 | [Own brand roles, focus on the brand fill and parameters per repository](0027-brand-roles-focus-and-repository-parameters.md) | accepted |
 | 0028 | [Five levels of Git autonomy](0028-git-autonomy-levels.md) | accepted |
 | 0029 | [Phase 2: gate, catalogue v0 and the reference kit](0029-phase-2-gate-catalogue-v0-and-reference-kit.md) | accepted |
+| 0030 | [No inheritance between handbooks](0030-no-inheritance-between-handbooks.md) | accepted |
