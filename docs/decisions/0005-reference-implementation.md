@@ -5,16 +5,19 @@ date: 2026-12-19
 
 # Tools are a reference, not a requirement
 
-## Context and problem statement
+## Context and Problem Statement
 
 Organisations use different platforms (GitHub, GitLab, Forgejo) and tools.
 
-## Considered options
+## Considered Options
 
-- Mandate GitHub, Nix, vendir and Renovate
-- Phrase requirements as outcomes, maintain one reference chain
+* Mandate GitHub, Nix, vendir and Renovate
+* Phrase requirements as outcomes, maintain one reference chain
 
-## Decision outcome
+## Decision Outcome
+
+Chosen option: "Phrase requirements as outcomes, maintain one reference chain", because
+organisations use different platforms (GitHub, GitLab, Forgejo) and tools.
 
 Requirements are phrased as outcomes ("dependencies are updated automatically"). GitHub, Nix dev
 shells, vendir and Renovate are the reference implementation; only that chain is maintained.
@@ -23,4 +26,5 @@ updates `flake.lock`).
 
 ### Consequences
 
-Other tools are allowed; adapters can come upstream later.
+* Good, because other tools are allowed.
+* Neutral, because only the reference chain is maintained; adapters can come upstream later.

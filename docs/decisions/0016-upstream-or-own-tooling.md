@@ -5,17 +5,20 @@ date: 2026-12-19
 
 # Upstream tools or own code
 
-## Context and problem statement
+## Context and Problem Statement
 
 Self-built scripts should be replaced where an established tool is genuinely better.
 
-## Considered options
+## Considered Options
 
-- Replace everything
-- Keep everything
-- Decide per area
+* Replace everything
+* Keep everything
+* Decide per area
 
-## Decision outcome
+## Decision Outcome
+
+Chosen option: "Decide per area", because self-built scripts should be replaced where an
+established tool is genuinely better.
 
 Replace: token lint and contrast (Terrazzo, per mode), link and anchor checks (lychee). Add:
 treefmt, markdownlint-cli2, typos, editorconfig-checker, check-jsonschema, a Nix-built `dist/` with
@@ -28,4 +31,4 @@ OSCAL as source format, Conftest for now.
 
 ### Consequences
 
-Each kept piece is smaller than the configuration of a foreign tool.
+* Good, because each kept piece is smaller than the configuration of a foreign tool.

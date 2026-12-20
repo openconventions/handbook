@@ -5,19 +5,24 @@ date: 2026-12-19
 
 # One extension model and a kit of components
 
-## Context and problem statement
+## Context and Problem Statement
 
 Open Conventions should fit organisations of any field, not only software companies, and still
 be easy to specialise for one organisation. The bases specialise in different ways under
 different names, and a handbook release of an organisation also needs files besides rules (agent
 skills, hooks, configuration presets, templates), which the bases do not cover yet.
 
-## Considered options
+## Considered Options
 
-- A fixed list of file types for software repositories
-- One extension model for every base, and a kit of components in a general format
+* A fixed list of file types for software repositories
+* One extension model for every base, and a kit of components in a general format
 
-## Decision outcome
+## Decision Outcome
+
+Chosen option: "One extension model for every base, and a kit of components in a general format",
+because Open Conventions should fit organisations of any field and still be easy to specialise,
+while the bases specialise in different ways under different names and a handbook release also
+needs files besides rules.
 
 **One extension model**, written once in `handbook-base/spec/extension-model.md` and referenced
 by every base, with six steps: vocabulary and schema of the base; selection (packs, profiles,
@@ -41,5 +46,5 @@ not needed now.
 
 ### Consequences
 
-The kit, the extension model and the four gaps come before the first pilot; each part gets its
-own tests and review.
+* Neutral, because the kit, the extension model and the four gaps come before the first pilot;
+  each part gets its own tests and review.

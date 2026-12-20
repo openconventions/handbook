@@ -5,16 +5,19 @@ date: 2026-12-19
 
 # Private until proven
 
-## Context and problem statement
+## Context and Problem Statement
 
 Publishing a half-finished standard invites judgement on an unfinished state.
 
-## Considered options
+## Considered Options
 
-- Public from the start
-- Private until it works in two organisations
+* Public from the start
+* Private until it works in two organisations
 
-## Decision outcome
+## Decision Outcome
+
+Chosen option: "Private until it works in two organisations", because publishing a half-finished
+standard invites judgement on an unfinished state.
 
 The repositories stay private until the bases work in at least two organisations (phase 5 of the
 roadmap). Before publishing: enable private vulnerability reporting, choose a contact for the code
@@ -22,4 +25,4 @@ of conduct, decide the copyright holder line.
 
 ### Consequences
 
-GitHub Pages and cross-organisation Renovate access start with publication.
+* Neutral, because GitHub Pages and cross-organisation Renovate access start with publication.

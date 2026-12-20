@@ -5,16 +5,19 @@ date: 2026-12-19
 
 # Real data and private material
 
-## Context and problem statement
+## Context and Problem Statement
 
 Real data and material from live systems must stay out of repositories, without over-strict rules.
 
-## Considered options
+## Considered Options
 
-- Strict data classes, encryption and retention
-- A few clear rules, strictness left to the organisation
+* Strict data classes, encryption and retention
+* A few clear rules, strictness left to the organisation
 
-## Decision outcome
+## Decision Outcome
+
+Chosen option: "A few clear rules, strictness left to the organisation", because real data and
+material from live systems must stay out of repositories, without over-strict rules.
 
 SEC-2 (MUST): no secrets, keys or real personal or customer data in a repository, its history or
 build outputs. SEC-4 (SHOULD): such material lives outside the repository in `private_dir` (default
@@ -24,4 +27,4 @@ purposes. SEC-6 (SHOULD): agents read real data according to `agent_real_data` =
 
 ### Consequences
 
-Organisations add stricter rules of their own where they need them.
+* Good, because organisations add stricter rules of their own where they need them.

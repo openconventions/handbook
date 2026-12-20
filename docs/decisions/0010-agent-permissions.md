@@ -5,16 +5,19 @@ date: 2026-12-19
 
 # Agent permissions
 
-## Context and problem statement
+## Context and Problem Statement
 
 Organisations differ in how freely agents may use Git.
 
-## Considered options
+## Considered Options
 
-- One fixed model
-- A parameter with a fixed core
+* One fixed model
+* A parameter with a fixed core
 
-## Decision outcome
+## Decision Outcome
+
+Chosen option: "A parameter with a fixed core", because organisations differ in how freely agents
+may use Git.
 
 A fixed MUST core (never deploy, change production or read production data without the operator's
 explicit order; publish to users only on explicit request; a merge or tag that deploys by itself
@@ -23,4 +26,4 @@ default `local`.
 
 ### Consequences
 
-Each organisation sets its level in its profile.
+* Neutral, because each organisation sets its level in its profile.

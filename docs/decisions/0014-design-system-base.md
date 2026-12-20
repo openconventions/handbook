@@ -5,16 +5,19 @@ date: 2026-12-19
 
 # Design-system base
 
-## Context and problem statement
+## Context and Problem Statement
 
 Products use different frameworks and platforms; a shared component library would fit none of them.
 
-## Considered options
+## Considered Options
 
-- Shared components
-- Tokens, base CSS and interaction contracts
+* Shared components
+* Tokens, base CSS and interaction contracts
 
-## Decision outcome
+## Decision Outcome
+
+Chosen option: "Tokens, base CSS and interaction contracts", because products use different
+frameworks and platforms, and a shared component library would fit none of them.
 
 Token-first with DTCG 2025.10 and resolver modifiers (reserved: `colorScheme`, `contrast`, `motion`,
 `density`, `brand`, `platform`); one neutral vocabulary (`brand` for identity, `action` for
@@ -25,4 +28,5 @@ permutation; CSS prefix `--ds-`, brand prefixes per organisation, both configura
 
 ### Consequences
 
-Products keep their own components and implement the documented interaction contracts.
+* Good, because products keep their own components and implement the documented interaction
+  contracts.
