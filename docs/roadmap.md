@@ -7,7 +7,7 @@ project looks the way it does.
 | Phase | Content | Gate | Status (2026-12-19) |
 | --- | --- | --- | --- |
 | 0 | Decisions, converter spike | Decisions taken, converter chosen, organisation created | done |
-| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | in progress (steps 1–5 done; extension model, kit and pilot open) |
+| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | in progress (steps 1–6 done; pilot open) |
 | 2 | Handbook: one tool, catalogue v0, pilots | Pilot organisation with unchanged `dist/` layout; consumers see only a minor update | open |
 | 3 | Brand: pipeline, migration per brand | Pilot brand builds byte-identical; consumer update pull requests green | open |
 | 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | open |
@@ -35,33 +35,18 @@ project looks the way it does.
    through vendir directory sources; its build is the integration test, offline once Terrazzo is
    installed.
 5. Done: independent reviews of steps 3 and 4, all findings fixed, local commits.
-6. Open: the extension model and the kit ([decision 0021](decisions/0021-extension-model-and-kit.md)),
-   in this order: `spec/extension-model.md` in `handbook-base`, referenced by every base; own
-   packs, own locales and translations, a declaration per repository, own brand platform
-   profiles; the kit of components (`component.toml`, delivery `reference` or `scaffold`).
-   Also fix what Example Co found in the bases: `brand.py` does not verify its own vendored base;
-   the required brand variants (symbol, colour, black and white) are not checked; `extensions.md`
-   of a design system is not checked; the embedded profile reads `VERSION` from two places and
-   does not say where embedded releases are built; `handbook-base` has no `VERSION` file like the
-   other bases; titles of own areas cannot be translated.
-   From the review of Example Co: releases of the bases and of organisations carry no licence
-   texts or SPDX data, so a vendored release is not REUSE-compliant on its own; the audit takes a
-   repository's name from its folder, which the declaration per repository should replace. To
-   weigh while designing: own packs (the review judged them over-engineering while `applies_to` is
-   informative) versus packs from third parties, such as a pack for schools that several schools
-   share.
-6b. Open: the adoption layer for agents ([decision 0024](decisions/0024-agents-first-adoption.md)):
-   the skill `adopt-open-conventions`, `init` in every tool, uniform `--json` findings with hints,
-   READMEs with the minimal path first.
-6c. Open, decided 2026-12-20: a feature freeze until the pilot (no new extension points), then
-   one overall review from four sides in parallel: adoption dry runs by fresh agents that get only
-   the adoption skill (a fictional software company and a fictional association); an editorial
-   review for people (readability, one terminology across the bases); an update exercise (0.1 to
-   0.2 with a breaking change and its migration) together with conformance to the open standards;
-   platform independence (without Nix, macOS and Windows, GitLab or Forgejo). Then the fixes.
-6d. In progress: the fixes from the [overall review of 2026-12-20](reviews/2026-12-20-overall-review.md)
-   (items G1–G9, H1–H7, B1–B5, D1–D6, P1–P2).
-6e. In progress: the repository `common` ([decision 0026](decisions/0026-common-repository.md)).
+6. Done (2026-12-19 to 2026-12-20), each with independent reviews:
+   - the extension model and the kit ([decisions 0021](decisions/0021-extension-model-and-kit.md)
+     to [0023](decisions/0023-licences-of-organisation-texts-and-kit.md)): six steps for every base,
+     kit components with `apply`, `repository.toml`, own locales and translations, own brand
+     profiles and collections, licences travelling with every release;
+   - the adoption layer for agents ([decision 0024](decisions/0024-agents-first-adoption.md)): the
+     skill `adopt-open-conventions`, `init` in every tool, shared `--json` findings with hints;
+   - a feature freeze and the [overall review of 2026-12-20](reviews/2026-12-20-overall-review.md)
+     from five sides, with [decision 0025](decisions/0025-audience-language-and-field-packs.md),
+     and all its fixes;
+   - the repository `common` for the shared parts
+     ([decision 0026](decisions/0026-common-repository.md)).
 7. Open: an early pilot. Move one small real handbook onto the bases on a branch, without
    merging, before the catalogue grows; adjust the bases to what the pilot shows. A fresh agent
    that gets only the adoption skill runs it.
