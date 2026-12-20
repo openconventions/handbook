@@ -43,11 +43,13 @@ project management never goes there.
 
 ## Working across the repositories
 
-- **Dependency order**: `common` → `handbook-base`, `brand-base`, `design-system-base` →
-  `examples`. After a change in `common`: commit it, run `vendir sync` and `scripts/build` in
-  every base, run their gates, commit them, then re-sync and rebuild Example Co (`scripts/sync`,
-  `scripts/build`) and run its gate. A base's gate fails while `common` has uncommitted changes,
-  because it compares `external/common` with `../common/dist`.
+- **Dependency order**: `common` → `handbook-base`, `brand-base` → `design-system-base` →
+  `examples`; design-system-base vendors the release of brand-base to check brand releases. After
+  a change in `common`: commit it, run `vendir sync` and `scripts/build` in every base (brand-base
+  before design-system-base), run their gates, commit them, then re-sync and rebuild Example Co
+  (`scripts/sync`, `scripts/build`) and run its gate. After a change in brand-base that changes its
+  `dist/`: the same in design-system-base, then Example Co. A base's gate fails while a base it
+  vendors has uncommitted changes, because it compares `external/` with the neighbour's `dist/`.
 - **Gates**: decide on the real exit code of `nix develop path:$PWD --command scripts/check`,
   never on the last line of piped output. Run heavy gates one at a time.
 - **Commits**: signed, after `gitleaks git --staged --redact --no-banner`, only on the owner's
