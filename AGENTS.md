@@ -36,6 +36,8 @@ project management never goes there.
   repository; examples use "Example Co" and `example.com`. Open standards, platforms and reference
   tools may be named. Material about the owner's own organisations lives outside all repositories
   in `../_private/`.
+- **German texts** (translations, locales) use the generic masculine for people ("Designer",
+  "Mitarbeiter"), without gender characters.
 - **The owner decides** publishing, pushing, tagging and anything with outside effect; commit only
   on the owner's instruction.
 
