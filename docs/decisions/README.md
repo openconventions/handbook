@@ -27,3 +27,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0020 | [Emoji style](0020-emoji-style.md) | proposed |
 | 0021 | [One extension model and a kit of components](0021-extension-model-and-kit.md) | accepted |
 | 0022 | [Extension points in detail](0022-extension-points-in-detail.md) | accepted |
+| 0023 | [Licences of organisation texts and of the kit](0023-licences-of-organisation-texts-and-kit.md) | accepted |
