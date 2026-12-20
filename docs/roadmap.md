@@ -7,7 +7,7 @@ project looks the way it does.
 | Phase | Content | Gate | Status (2026-12-19) |
 | --- | --- | --- | --- |
 | 0 | Decisions, converter spike | Decisions taken, converter chosen, organisation created | done |
-| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | in progress (steps 1–7 done; pilot gaps open) |
+| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | done (2026-12-20) |
 | 2 | Handbook: one tool, catalogue v0, pilots | Pilot organisation with unchanged `dist/` layout; consumers see only a minor update | open |
 | 3 | Brand: pipeline, migration per brand | Pilot brand builds byte-identical; consumer update pull requests green | open |
 | 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | open |
@@ -53,8 +53,10 @@ project looks the way it does.
    review rounds of the check runner: checks run only from the auditor's own release, isolated.
 9. Done (2026-12-20): a second, independent pilot with another kind of organisation (German,
    handbook, brand and design system) on unmerged branches ([pilot 2](reviews/2026-12-20-pilot-2.md)).
-10. Open: the fixes from the second pilot (Q1–Q13 and the friction list); then phase 1 is complete
-    and catalogue v0 begins.
+10. Done (2026-12-20): the fixes from the second pilot (Q1–Q13 and the friction list), with
+    [decisions 0027](decisions/0027-brand-roles-focus-and-repository-parameters.md) and
+    [0028](decisions/0028-git-autonomy-levels.md), reviewed independently; Example Co green.
+    Phase 1 is complete.
 
 ## Phase 2 to 4 in short
 
