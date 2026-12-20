@@ -7,7 +7,7 @@ project looks the way it does.
 | Phase | Content | Gate | Status (2026-12-19) |
 | --- | --- | --- | --- |
 | 0 | Decisions, converter spike | Decisions taken, converter chosen, organisation created | done |
-| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | in progress (steps 1–6 done; pilot open) |
+| 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | in progress (steps 1–7 done; pilot gaps open) |
 | 2 | Handbook: one tool, catalogue v0, pilots | Pilot organisation with unchanged `dist/` layout; consumers see only a minor update | open |
 | 3 | Brand: pipeline, migration per brand | Pilot brand builds byte-identical; consumer update pull requests green | open |
 | 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | open |
@@ -47,9 +47,10 @@ project looks the way it does.
      and all its fixes;
    - the repository `common` for the shared parts
      ([decision 0026](decisions/0026-common-repository.md)).
-7. Open: an early pilot. Move one small real handbook onto the bases on a branch, without
-   merging, before the catalogue grows; adjust the bases to what the pilot shows. A fresh agent
-   that gets only the adoption skill runs it.
+7. Done (2026-12-20): the pilot with a real organisation's handbook on an unmerged branch,
+   by a fresh agent with only the adoption skill ([pilot](reviews/2026-12-20-pilot.md)).
+8. Open: close the gaps the pilot found (K1–K5 and the friction list); then phase 1 is complete
+   and catalogue v0 begins.
 
 ## Phase 2 to 4 in short
 
