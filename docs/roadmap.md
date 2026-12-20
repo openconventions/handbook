@@ -4,11 +4,11 @@ Open Conventions is built privately and published only after it works in at leas
 organisations. Each phase ends at a gate; the [decisions](decisions/README.md) record why the
 project looks the way it does.
 
-| Phase | Content | Gate | Status (2026-12-19) |
+| Phase | Content | Gate | Status (2026-12-20) |
 | --- | --- | --- | --- |
 | 0 | Decisions, converter spike | Decisions taken, converter chosen, organisation created | done |
 | 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | done (2026-12-20) |
-| 2 | Handbook: one tool, catalogue v0, pilots | Pilot organisation with unchanged `dist/` layout; consumers see only a minor update | open |
+| 2 | Handbook: catalogue v0, reference kit, first move | One organisation moved, all its repositories audit green, the move documented as one major with migration notes ([decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-reference-kit.md)) | in progress |
 | 3 | Brand: pipeline, migration per brand | Pilot brand builds byte-identical; consumer update pull requests green | open |
 | 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | open |
 | 5 | Publication | Name, licences, community files, Pages, vulnerability reporting | open |
@@ -58,28 +58,31 @@ project looks the way it does.
     [0028](decisions/0028-git-autonomy-levels.md), reviewed independently; Example Co green.
     Phase 1 is complete.
 
-## Phase 2 to 4 in short
+## Phase 2 in detail
 
-- Phase 2: catalogue v0 from about 42 general rules plus 16 rules with parameters; then the
-  one-time compaction of rule IDs with a mapping table
-  ([decision 0019](decisions/0019-compact-rule-ids-once.md)); the emoji style as a parameter
-  ([decision 0020](decisions/0020-emoji-style.md)); one handbook tool with switches
-  instead of copies; pilots with small organisations first.
+Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-reference-kit.md).
+
+1. Done (2026-12-20): catalogue v0 in handbook-base, 73 rules in English and German: the general
+   rules of the existing handbooks with parameters for what differs, the packs `governance` and
+   `publishing` ([decision 0025](decisions/0025-audience-language-and-field-packs.md)), first `oss`
+   and `data` rules, the emoji style as a parameter ([decision 0020](decisions/0020-emoji-style.md)),
+   dense IDs ([decision 0019](decisions/0019-compact-rule-ids-once.md)); the seed IDs keep their
+   meaning. `MUST` only for what agents may do, secrets and personal data; a short agents' core by
+   default.
+2. Done (2026-12-20): the reference kit, the reference implementation as optional kit components in
+   the pack `reference` with checks that go with them, the delivery `fetched` for the Renovate
+   preset, and the core check `no-secret-files`.
+3. Done (2026-12-20): two independent reviews and a targeted re-review, every finding fixed;
+   Example Co green.
+4. Open: the first organisation moves onto the bases (a small English-language one, on branches;
+   the owner's answers to its pilot questions are in).
+5. Open: decide on inheritance between handbooks from the copies that remain after the move.
+
+## Phase 3 and 4 in short
+
 - Phase 3: brand pipeline adopted brand by brand; consumers move to `dist/**` plus `usage`.
 - Phase 4: the vocabulary applied per organisation; products move to their design system one by
   one with a drift test.
-
-## Open before phase 2
-
-- The gate of phase 2 says "unchanged `dist/` layout; consumers see only a minor update". Both
-  pilots showed that moving an organisation's handbook onto the bases is a major for its consumers
-  (new area file names, `X-` rule IDs, `repository.toml`, `apply`). Proposed gate: one organisation
-  moved, all its repositories audit green, the move documented as one major with migration notes.
-  Decision by the owner pending.
-- Catalogue v0 starts from the rule set the owner's organisations share (listed in
-  `../_private/migration-plan.md`), the pilots' mapping tables and decision
-  [0025](decisions/0025-audience-language-and-field-packs.md) (field packs `governance` and
-  `publishing`, field-neutral wording).
 
 ## Phase 5 checklist
 

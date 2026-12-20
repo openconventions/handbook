@@ -33,3 +33,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0026 | [A common repository for what every base shares](0026-common-repository.md) | accepted |
 | 0027 | [Own brand roles, focus on the brand fill and parameters per repository](0027-brand-roles-focus-and-repository-parameters.md) | accepted |
 | 0028 | [Five levels of Git autonomy](0028-git-autonomy-levels.md) | accepted |
+| 0029 | [Phase 2: gate, catalogue v0 and the reference kit](0029-phase-2-gate-catalogue-v0-and-reference-kit.md) | accepted |
