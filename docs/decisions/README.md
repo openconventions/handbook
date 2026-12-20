@@ -32,3 +32,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0025 | [Audience, language of own rules and field packs](0025-audience-language-and-field-packs.md) | accepted |
 | 0026 | [A common repository for what every base shares](0026-common-repository.md) | accepted |
 | 0027 | [Own brand roles, focus on the brand fill and parameters per repository](0027-brand-roles-focus-and-repository-parameters.md) | accepted |
+| 0028 | [Five levels of Git autonomy](0028-git-autonomy-levels.md) | accepted |
