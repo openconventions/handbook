@@ -80,15 +80,19 @@ Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-referenc
    tagged the organisation's handbook and moved its other repositories onto that tag.
 5. Done (2026-12-20): no inheritance between handbooks
    ([decision 0030](decisions/0030-no-inheritance-between-handbooks.md)).
-6. In progress: the second organisation moves (English, a product with a brand consumer), on
-   branches with reviews.
-7. In progress: the contracts before the first release
+6. Done on branches (2026-12-20): the second organisation moved (English, a product with a brand
+   consumer), with reviews; it keeps no own rule, 30 amendments. Both moves wait for the owner's
+   merges and tags.
+7. Done (2026-12-20): the contracts before the first release
    ([decision 0031](decisions/0031-contracts-before-the-first-release.md)): amendments as files on
-   every rule and visible in the core, explanations in `repository.toml`, schema clean-up, unused
-   concepts removed, the owner's habits as parameters; then both moves updated once.
-8. Open: before publication, the specification split from tool documentation, shared code in
-   `common` with the handbook tool as a package, the kit under CC0-1.0; still open from the first
-   move: deny rules for host commands, checks of platform settings and of references.
+   every rule with a short line in the agents' core, explanations in `repository.toml` naming the
+   checks they silence, schema clean-up, unused concepts removed, the owner's habits as parameters;
+   the audit advises by default with `--strict` for a hard gate, light exceptions, and a threat
+   model in the specification; both moves updated and reviewed.
+8. In progress: before publication. Done: the specification split from the reference tools'
+   documentation (`docs/reference-tool.md` in every base), the kit under CC0-1.0. Open: shared code
+   in `common` with the handbook tool as a package; checks of platform settings and of references
+   between repositories; an adopter outside the owner's stack.
 
 ## Phase 3 and 4 in short
 
