@@ -80,9 +80,9 @@ Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-referenc
    tagged the organisation's handbook and moved its other repositories onto that tag.
 5. Done (2026-12-20): no inheritance between handbooks
    ([decision 0030](decisions/0030-no-inheritance-between-handbooks.md)).
-7. In progress: the second organisation moves (English, a product with a brand consumer), on
+6. In progress: the second organisation moves (English, a product with a brand consumer), on
    branches with reviews.
-6. Open: the points of the first move left for later (amendments in the core, amendments for some
+7. Open: the points of the first move left for later (amendments in the core, amendments for some
    repository kinds, deny rules for host commands, checks of platform settings and of references).
 
 ## Phase 3 and 4 in short
