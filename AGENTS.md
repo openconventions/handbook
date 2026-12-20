@@ -38,22 +38,25 @@ project management never goes there.
   in `../_private/`.
 - **German texts** (translations, locales) use the generic masculine for people ("Designer",
   "Mitarbeiter"), without gender characters.
-- **The owner decides** publishing, pushing, tagging and anything with outside effect; commit only
-  on the owner's instruction.
+- **The owner decides** publication (making repositories public) and anything outside these
+  repositories; agents commit, push, merge, tag and release in them (owner's instruction of
+  2026-12-20).
 
 ## Working across the repositories
 
 - **Dependency order**: `common` → `handbook-base`, `brand-base` → `design-system-base` →
-  `examples`; design-system-base vendors the release of brand-base to check brand releases. After
-  a change in `common`: commit it, run `vendir sync` and `scripts/build` in every base (brand-base
-  before design-system-base), run their gates, commit them, then re-sync and rebuild Example Co
-  (`scripts/sync`, `scripts/build`) and run its gate. After a change in brand-base that changes its
-  `dist/`: the same in design-system-base, then Example Co. A base's gate fails while a base it
-  vendors has uncommitted changes, because it compares `external/` with the neighbour's `dist/`.
+  `examples`; design-system-base vendors the release of brand-base to check brand releases. The
+  bases vendor each other from release tags (`vendir.yml`), Example Co from the neighbours'
+  `dist/` folders, so it tests the unreleased state. To change `common` (or brand-base for
+  design-system-base): point the consumer's `vendir.yml` at `../<name>/dist` for the work, run
+  `vendir sync`, `scripts/build` and the gates in dependency order (the gate then compares
+  `external/` with the neighbour's `dist/`), release the changed base (`## [X.Y.Z]` in its
+  changelog, signed tag, GitHub release), pin the consumers to the new tag, and finally re-sync
+  and rebuild Example Co (`scripts/sync`, `scripts/build`) and run its gate.
 - **Gates**: decide on the real exit code of `nix develop path:$PWD --command scripts/check`,
   never on the last line of piped output. Run heavy gates one at a time.
-- **Commits**: signed, after `gitleaks git --staged --redact --no-banner`, only on the owner's
-  instruction; in the owner's organisation repositories check the author identity first.
+- **Commits**: signed, after `gitleaks git --staged --redact --no-banner`; in the owner's
+  organisation repositories check the author identity first.
 - **Reviews**: a fresh agent with the `review-findings` skill and the code, not the conclusion;
   security-relevant parts (SVG and office safety, the check runner, resolver sources) get a
   targeted re-review after fixes; stop when only edge cases of a documented threat model remain,

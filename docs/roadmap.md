@@ -19,12 +19,14 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 
 Phase 2, step 8: what remains before publication.
 
-- [ ] Shared code in `common`, with the handbook tool as a package (in progress)
+- [x] Shared code in `common`, with the handbook tool as a package
+- [x] Release 0.1.0 of `common`, `handbook-base`, `brand-base` and `design-system-base` (private
+  until publication)
 - [ ] Checks of platform settings and of references between repositories
 - [ ] An adopter outside the owner's stack (no Nix, not the owner's agent, preferably not
   software) green ([decision 0031](decisions/0031-contracts-before-the-first-release.md))
-- [ ] The owner's merges and tags for the two moved organisations: handbook-base tagged, each
-  organisation's handbook merged and tagged, its other repositories moved onto that tag (in
+- [ ] The two moved organisations: each organisation's handbook on handbook-base 0.1.0, merged and
+  tagged, its other repositories moved onto that tag (in
   progress; needed for the gate of phase 2)
 
 ## Next
