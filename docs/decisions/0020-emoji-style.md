@@ -40,6 +40,10 @@ Proposed, to be confirmed before publication (phase 5):
   `.agents/`) always use `none`.
 * An organisation narrows or extends `guided` through an amendment in its profile, not through a
   deviation.
+* **Generated handbook pages** follow the profile setting `[settings.docs] emoji_style` (`none` or
+  `guided`, with a legend of emojis per area, level and deviation kind): `guided` places one emoji
+  in the title and in every second-level heading of the generated `docs/` pages; files for agents
+  (`agents/`) never carry emojis. The catalogue rule above governs the pages people write.
 
 ### Consequences
 
