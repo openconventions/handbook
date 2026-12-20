@@ -51,8 +51,10 @@ project looks the way it does.
    by a fresh agent with only the adoption skill ([pilot](reviews/2026-12-20-pilot.md)).
 8. Done (2026-12-20): the gaps the pilot found (K1–K5 and the friction list), with two security
    review rounds of the check runner: checks run only from the auditor's own release, isolated.
-9. In progress: a second, independent pilot with another kind of organisation (German, handbook,
-   brand and design system) to verify step 8; then phase 1 is complete and catalogue v0 begins.
+9. Done (2026-12-20): a second, independent pilot with another kind of organisation (German,
+   handbook, brand and design system) on unmerged branches ([pilot 2](reviews/2026-12-20-pilot-2.md)).
+10. Open: the fixes from the second pilot (Q1–Q13 and the friction list); then phase 1 is complete
+    and catalogue v0 begins.
 
 ## Phase 2 to 4 in short
 
