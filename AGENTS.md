@@ -3,7 +3,7 @@
 The handbook of the Open Conventions project itself: how the project works, its
 [decisions](docs/decisions/README.md) and its [roadmap](docs/roadmap.md). Every agent working on
 any Open Conventions repository reads the roadmap and the decisions first. The bases
-(`handbook-base`, `brand-base`, `design-system-base`) contain only what organisations inherit;
+(`handbook-base`, `brand-base`, `design-system-base`) contain only what organisations adopt;
 project management never goes there.
 
 ## Commands
@@ -31,7 +31,7 @@ project management never goes there.
   carry `<!-- validate: <schema> -->`; an independent review by a fresh agent before commits.
 - **Recorded.** A decision that changes the project gets a new file in `docs/decisions/` (MADR,
   never rewritten, superseded by a new one); `docs/roadmap.md` shows the current state and the next
-  steps.
+  steps; finished steps move to `docs/history.md`.
 - **Neutral.** Never name a real organisation, person or customer in any Open Conventions
   repository; examples use "Example Co" and `example.com`. Open standards, platforms and reference
   tools may be named. Material about the owner's own organisations lives outside all repositories
