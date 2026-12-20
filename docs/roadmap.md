@@ -49,8 +49,9 @@ project looks the way it does.
      ([decision 0026](decisions/0026-common-repository.md)).
 7. Done (2026-12-20): the pilot with a real organisation's handbook on an unmerged branch,
    by a fresh agent with only the adoption skill ([pilot](reviews/2026-12-20-pilot.md)).
-8. Open: close the gaps the pilot found (K1–K5 and the friction list); then phase 1 is complete
-   and catalogue v0 begins.
+8. In progress: close the gaps the pilot found (K1–K5 and the friction list).
+9. Open: a second, independent pilot with another kind of organisation (German, handbook,
+   brand and design system) to verify step 8; then phase 1 is complete and catalogue v0 begins.
 
 ## Phase 2 to 4 in short
 
