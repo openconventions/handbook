@@ -85,3 +85,12 @@ open part of step 8 is in the [roadmap](roadmap.md#now).
    model in the specification; both moves updated and reviewed.
 8. Before publication, done so far: the specification split from the reference tools'
    documentation (`docs/reference-tool.md` in every base), the kit under CC0-1.0.
+
+### Phase 2, finished (2026-12-21)
+
+- Release 0.1.0 of `common`, `handbook-base`, `brand-base` and `design-system-base`, signed tags
+  and GitHub releases, private until publication; the bases vendor each other from tags.
+- The shared code moved to `common` (`oc_tools.py`), the handbook tool became a package, and the
+  documentation of every repository follows one structure.
+- Both moved organisations merged and tagged their handbooks as one major version with migration
+  notes, and moved their other repositories onto that tag; their cross-audits are green.

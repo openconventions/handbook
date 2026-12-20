@@ -10,24 +10,19 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 | --- | --- | --- | --- |
 | 0 | Decisions, converter spike | Decisions taken, converter chosen, organisation created | done |
 | 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | done |
-| 2 | Handbook: catalogue v0, reference kit, first move | One organisation moved, all its repositories audit green, the move documented as one major with migration notes ([decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-reference-kit.md)) | in progress |
+| 2 | Handbook: catalogue v0, reference kit, first move | One organisation moved, all its repositories audit green, the move documented as one major with migration notes ([decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-reference-kit.md)) | done |
 | 3 | Brand: pipeline, migration per brand | Pilot brand builds byte-identical; consumer update pull requests green | open |
 | 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | open |
 | 5 | Publication | Name, licences, community files, Pages, vulnerability reporting | open |
 
 ## Now
 
-Phase 2, step 8: what remains before publication.
+Phase 2 is done: two organisations moved onto handbook-base 0.1.0, merged and tagged, all their
+repositories audit green ([history](history.md)). What remains before publication:
 
-- [x] Shared code in `common`, with the handbook tool as a package
-- [x] Release 0.1.0 of `common`, `handbook-base`, `brand-base` and `design-system-base` (private
-  until publication)
 - [ ] Checks of platform settings and of references between repositories
 - [ ] An adopter outside the owner's stack (no Nix, not the owner's agent, preferably not
   software) green ([decision 0031](decisions/0031-contracts-before-the-first-release.md))
-- [ ] The two moved organisations: each organisation's handbook on handbook-base 0.1.0, merged and
-  tagged, its other repositories moved onto that tag (in
-  progress; needed for the gate of phase 2)
 
 ## Next
 
