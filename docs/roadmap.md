@@ -11,17 +11,20 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 | 0 | Decisions, converter spike | Decisions taken, converter chosen, organisation created | done |
 | 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | done |
 | 2 | Handbook: catalogue v0, reference kit, first move | One organisation moved, all its repositories audit green, the move documented as one major with migration notes ([decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-reference-kit.md)) | done |
-| 3 | Brand: pipeline, migration per brand | The pilot brand moved onto brand-base and released; its consumers updated and green ([decision 0032](decisions/0032-phase-3-gate-and-less-ceremony-in-the-bases.md)) | open |
-| 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | open |
+| 3 | Brand: pipeline, migration per brand | The pilot brand moved onto brand-base and released; its consumers updated and green ([decision 0032](decisions/0032-phase-3-gate-and-less-ceremony-in-the-bases.md)) | done |
+| 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | done |
 | 5 | Publication | Name, licences, community files, Pages, vulnerability reporting | open |
 
 ## Now
 
-Phase 2 is done: two organisations moved onto handbook-base 0.1.0, merged and tagged, all their
-repositories audit green ([history](history.md)).
+Phases 2 to 4 are done. Six organisations moved their handbooks onto handbook-base. The pilot
+organisation also moved its brand onto brand-base and its design system onto design-system-base,
+in a repository of its own, and its product consumes both without own copies of the values
+([history](history.md)).
 
-Next: the owner's remaining organisations move their handbooks onto handbook-base one by one, the
-first ones in German; finally this project handbook becomes a profile built with handbook-base.
+Next: the remaining organisation and then the brands and design systems of the others move one
+organisation at a time, all three bases in one go; finally this project handbook becomes a profile
+built with handbook-base.
 
 What remains before publication:
 

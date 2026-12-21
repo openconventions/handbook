@@ -94,3 +94,11 @@ open part of step 8 is in the [roadmap](roadmap.md#now).
   documentation of every repository follows one structure.
 - Both moved organisations merged and tagged their handbooks as one major version with migration
   notes, and moved their other repositories onto that tag; their cross-audits are green.
+
+### Phases 3 and 4, pilot (2026-12-21)
+
+- The pilot organisation's brand moved onto brand-base 0.2.0 as a major release; its design
+  system became a repository of its own on design-system-base 0.2.0 with the values the owner
+  decided; its product consumes both, and screenshots before and after are pixel-identical.
+- Before that, the bases dropped needless strictness (decision 0032): MUST rules and errors only
+  where something breaks or harm follows.
