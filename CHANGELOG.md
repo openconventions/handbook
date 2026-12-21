@@ -18,3 +18,7 @@ All notable changes to this repository are documented here. The format follows
 - `README.md` points people to the contribution guide and agents to `AGENTS.md`, links the reviews
   and this changelog and states the licences.
 - `AGENTS.md` says that organisations adopt the bases, not inherit them (decision 0030).
+- Decision 0032: the gate of phase 3 is a brand moved onto brand-base and released with its
+  consumers green, no longer a byte-identical build; the bases keep MUST and errors only for what
+  breaks or harms without them. The roadmap shows the new gate and a shared release-notes tool for
+  later.

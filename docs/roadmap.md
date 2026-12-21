@@ -1,6 +1,6 @@
 # Roadmap
 
-As of 2026-12-20.
+As of 2026-12-21.
 
 Open Conventions is built privately and published only after it works in at least two
 organisations. Each phase ends at a gate. The finished steps are in the [history](history.md); the
@@ -11,7 +11,7 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 | 0 | Decisions, converter spike | Decisions taken, converter chosen, organisation created | done |
 | 1 | Bases v0: specification, schemas, vocabulary, rule format, core tooling, Example Co | Example Co builds green with all three bases | done |
 | 2 | Handbook: catalogue v0, reference kit, first move | One organisation moved, all its repositories audit green, the move documented as one major with migration notes ([decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-reference-kit.md)) | done |
-| 3 | Brand: pipeline, migration per brand | Pilot brand builds byte-identical; consumer update pull requests green | open |
+| 3 | Brand: pipeline, migration per brand | The pilot brand moved onto brand-base and released; its consumers updated and green ([decision 0032](decisions/0032-phase-3-gate-and-less-ceremony-in-the-bases.md)) | open |
 | 4 | Design system: vocabulary v1, outputs, products one by one | Values per organisation decided; first product without own copies | open |
 | 5 | Publication | Name, licences, community files, Pages, vulnerability reporting | open |
 
@@ -32,8 +32,15 @@ What remains before publication:
 ## Next
 
 - Phase 3: the brand pipeline, adopted brand by brand; consumers move to `dist/**` plus `usage`.
+  The bases keep MUST and errors for what breaks or harms without them, everything else is a
+  recommendation or a warning ([decision 0032](decisions/0032-phase-3-gate-and-less-ceremony-in-the-bases.md)).
 - Phase 4: the vocabulary applied per organisation; products move to their design system one by
   one with a drift test.
+
+## Later
+
+- A shared tool for release notes (tag from `VERSION`, notes from the changelog section, the
+  archive from `dist/`), once a second organisation needs one besides the bases.
 
 ## Phase 5 checklist
 
