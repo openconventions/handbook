@@ -18,7 +18,9 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 ## Now
 
 Phase 2 is done: two organisations moved onto handbook-base 0.1.0, merged and tagged, all their
-repositories audit green ([history](history.md)). What remains before publication:
+repositories audit green ([history](history.md)). Next: the owner's remaining organisations move their handbooks onto handbook-base one by one, the
+first ones in German, and finally this project handbook becomes a profile built with handbook-base.
+What remains before publication:
 
 - [ ] Checks of platform settings and of references between repositories
 - [ ] An adopter outside the owner's stack (no Nix, not the owner's agent, preferably not
