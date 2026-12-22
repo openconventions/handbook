@@ -32,20 +32,20 @@ Gate: Example Co builds green with all three bases. Done on 2026-12-20.
      profiles and collections, licences travelling with every release;
    - the adoption layer for agents ([decision 0024](decisions/0024-agents-first-adoption.md)): the
      skill `adopt-open-conventions`, `init` in every tool, shared `--json` findings with hints;
-   - a feature freeze and the [overall review of 2026-12-20](reviews/2026-12-20-overall-review.md)
+   - a feature freeze and the overall review of 2026-12-20
      from five sides, with [decision 0025](decisions/0025-audience-language-and-field-packs.md),
      and all its fixes;
    - the repository `common` for the shared parts
      ([decision 0026](decisions/0026-common-repository.md)).
 7. 2026-12-20: the pilot with a real organisation's handbook on an unmerged branch, by a fresh
-   agent with only the adoption skill ([pilot](reviews/2026-12-20-pilot.md)).
-8. 2026-12-20: the gaps that [pilot](reviews/2026-12-20-pilot.md) found (an organisation's own
+   agent with only the adoption skill.
+8. 2026-12-20: the gaps that pilot found (an organisation's own
    checks, migrating from an own handbook, levels and scope of existing rules, the size of the
    agents' core, one text for two audiences, and its friction list), with two security review
    rounds of the check runner: checks run only from the auditor's own release, isolated.
 9. 2026-12-20: a second, independent pilot with another kind of organisation (German, handbook,
-   brand and design system) on unmerged branches ([pilot 2](reviews/2026-12-20-pilot-2.md)).
-10. 2026-12-20: the fixes from the [second pilot](reviews/2026-12-20-pilot-2.md) (its blockers,
+   brand and design system) on unmerged branches.
+10. 2026-12-20: the fixes from the second pilot (its blockers,
     costly items and friction list), with
     [decisions 0027](decisions/0027-brand-roles-focus-and-repository-parameters.md) and
     [0028](decisions/0028-git-autonomy-levels.md), reviewed independently; Example Co green.
@@ -69,7 +69,7 @@ open part of step 8 is in the [roadmap](roadmap.md#-now).
 3. 2026-12-20: two independent reviews and a targeted re-review, every finding fixed; Example Co
    green.
 4. 2026-12-20, on branches: the first organisation moved onto the bases, with two reviews and their
-   fixes ([first move](reviews/2026-12-20-first-move.md)); of about 60 own rules 3 remain, with 17
+   fixes; of about 60 own rules 3 remain, with 17
    amendments. The gate is reached once the owner has tagged handbook-base, merged and tagged the
    organisation's handbook and moved its other repositories onto that tag.
 5. 2026-12-20: no inheritance between handbooks
@@ -128,3 +128,9 @@ open part of step 8 is in the [roadmap](roadmap.md#-now).
   (decision 0037): common 0.5.0, handbook-base 0.7.0, brand-base 0.4.0 and design-system-base 0.5.0.
   The self-audit now really runs the checks of the kit.
 - The project got a documentation website, built from the releases.
+
+### What the project can stand behind (2026-12-23)
+
+- Every rule and page was checked for its origin and its claims
+  ([decision 0038](decisions/0038-what-the-project-can-stand-behind.md)): handbook-base 0.8.0,
+  brand-base 0.5.0 and design-system-base 0.6.0.

@@ -1,6 +1,6 @@
 # 🎯 Roadmap
 
-As of 2026-12-22.
+As of 2026-12-23.
 
 Open Conventions is built privately and published only after it works in at least two
 organisations. Each phase ends at a gate. The finished steps are in the [history](history.md); the
@@ -22,11 +22,11 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 
 Phases 2 to 4 are done. All eight organisations are complete on the bases: their handbooks, and where
 they have one their brand and their design system, with every repository that uses them
-([history](history.md)). They all follow the current releases.
+([history](history.md)). They follow handbook-base 0.7 and take 0.8 with their next update.
 
-The current releases are the last ones with larger changes before the publication: clearer names, a
-pack of its own for work with AI agents, and what most organisations had added by themselves
-([decision 0037](decisions/0037-the-last-changes-before-publication.md)).
+The last larger changes before the publication are done: clearer names, a pack of its own for work with
+AI agents ([decision 0037](decisions/0037-the-last-changes-before-publication.md)), and a check whether
+every sentence holds ([decision 0038](decisions/0038-what-the-project-can-stand-behind.md)).
 
 The project follows its own standard: this handbook is a profile built with handbook-base, and all
 its repositories follow it ([decision 0036](decisions/0036-the-project-follows-its-own-handbook.md)).
@@ -50,8 +50,9 @@ What remains before publication:
 - [x] GitHub shows a licence for every repository: it reads only a `LICENSE` file at the root, not
   `LICENSES/` and `REUSE.toml`. `brand` has none, because its artwork is reserved
 - [ ] Social preview image uploaded for every repository (GitHub offers it only once it is public)
-- [ ] Code of conduct with a contact chosen by the owner
-- [ ] Copyright holder line confirmed (`REUSE.toml`)
+- [x] Code of conduct: none while only the maintainers take part, and never with a contact address
+  ([decision 0038](decisions/0038-what-the-project-can-stand-behind.md))
+- [x] Copyright holder line confirmed: "2026 Open Conventions contributors"
 - [x] Emoji style of the project's own pages decided
   ([decision 0034](decisions/0034-guided-emojis-and-one-look.md))
 - [x] Release v0.1.0 of every base, then organisations switch vendir sources to Git tags
