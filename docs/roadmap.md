@@ -36,7 +36,7 @@ repository shows them on its pages, which follow [one look](look.md).
 
 What remains before publication:
 
-- [ ] The organisations follow the last releases before publication
+- [x] The organisations follow the last releases before publication
 - [ ] An adopter outside the owner's stack (no Nix, not the owner's agent, preferably not
   software) green ([decision 0031](decisions/0031-contracts-before-the-first-release.md))
 
