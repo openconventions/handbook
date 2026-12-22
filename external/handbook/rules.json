@@ -2,7 +2,7 @@
   "organisation": "Open Conventions",
   "release": {
     "name": "openconventions/handbook",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "standard": {
     "name": "openconventions/handbook-base",

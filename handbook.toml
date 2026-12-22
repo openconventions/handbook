@@ -19,7 +19,6 @@ name = "openconventions/handbook"   # the version of the release is in VERSION
 [params]
 git_autonomy = "merge"   # AGT-4; releases: the exception in exceptions.toml
 emoji_style = "guided"   # DOC-3; the legend: docs/look.md
-markdown_max_line_length = "100"   # editorconfig: as .markdownlint-cli2.yaml
 
 [areas]
 X-OC = { key = "conventions", title = { en = "Changing the conventions" }, when = { en = "change a rule, a specification, a schema, a tool, the kit or an example of Open Conventions" } }
@@ -29,5 +28,6 @@ X-OC = { key = "conventions", title = { en = "Changing the conventions" }, when 
 emoji = { handbook = "📚", agents = "🤖", working = "🎯", security = "🔒", documentation = "📖", repositories = "📦", code = "💻", git = "🌿", dependencies = "📥", releases = "🚢", brand = "🎨", open-source = "🌍", conventions = "🧭", deviations = "🔀", exceptions = "⏳", explanations = "💡", MUST = "❗", SHOULD = "📏" }
 
 [kit]
-# No update service yet: it starts with the publication (exceptions.toml, DEP-1).
-deselect = ["renovate-config", "renovate-pin", "renovate-preset"]
+# No update service yet: it starts with the publication (exceptions.toml, DEP-1). Decisions are only in
+# this repository (amend/DOC-7.en.md), so the others need no template for them.
+deselect = ["renovate-config", "renovate-pin", "renovate-preset", "decision-record"]

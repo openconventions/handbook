@@ -28,8 +28,8 @@ The current releases carry what these moves showed: release notes of private rep
 public pull requests, Git hooks run again after a move, an update names the duties a shorter text may
 lose, and one tool makes the releases ([decision 0035](decisions/0035-one-release-tool.md)).
 
-This handbook is a profile built with handbook-base now, and the project's other repositories follow
-it one after the other ([decision 0036](decisions/0036-the-project-follows-its-own-handbook.md)).
+The project follows its own standard: this handbook is a profile built with handbook-base, and all
+eight repositories follow it ([decision 0036](decisions/0036-the-project-follows-its-own-handbook.md)).
 
 The project has a logo and colours of its own: the repository `brand`, built with brand-base. Every
 repository shows them on its pages, which follow [one look](look.md).

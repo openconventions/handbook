@@ -6,6 +6,19 @@ All notable changes to this repository are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-22
+
+### Changed
+
+- `scripts/check` is one file for every repository of the project: it leaves out vendored and
+  generated files everywhere and checks that the repository follows the handbook.
+- The template for decision records is no longer delivered, because decisions of the project are only
+  in this repository.
+
+### Removed
+
+- `scripts/scaffold.py`: every repository exists by now, and the handbook tool starts a new one.
+
 ## [0.1.0] - 2026-12-22
 
 The first release. The handbook of the project is built with handbook-base 0.6.0 and vendored by the

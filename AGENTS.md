@@ -16,8 +16,9 @@ before you change a base.
   `vendir sync` and `python3 external/handbook-base/tools/handbook.py apply .`.
 - `python3 ../common/dist/tools/oc_publish.py . --publish --title handbook` – tags and publishes
   the release after the gate; without `--publish` it changes nothing on GitHub.
-- `scripts/scaffold.py <root> <repo>` – writes the shared scaffold for one new repository; compare
-  the result with an existing repository, which may have moved on.
+- A new repository of the project starts with `handbook.py init-repository` and
+  `handbook.py apply`; it copies `scripts/check` from here, which is the same file in every
+  repository.
 
 ## Changing the handbook
 

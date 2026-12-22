@@ -119,4 +119,5 @@ open part of step 8 is in the [roadmap](roadmap.md#-now).
 
 ### The project follows its own handbook (2026-12-22)
 
-- This handbook became a profile built with handbook-base (decision 0036).
+- This handbook became a profile built with handbook-base (decision 0036), and the seven other
+  repositories follow its release. The audit of all eight is green. One check gate serves them all.
