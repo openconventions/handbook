@@ -37,3 +37,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0030 | [No inheritance between handbooks](0030-no-inheritance-between-handbooks.md) | accepted |
 | 0031 | [Contracts before the first release](0031-contracts-before-the-first-release.md) | accepted |
 | 0032 | [Phase 3 gate and less ceremony in the bases](0032-phase-3-gate-and-less-ceremony-in-the-bases.md) | accepted |
+| 0033 | [A short core, texts of packs and calm updates](0033-short-core-pack-texts-and-calm-updates.md) | accepted |

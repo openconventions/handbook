@@ -17,14 +17,16 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 
 ## Now
 
-Phases 2 to 4 are done. Six organisations moved their handbooks onto handbook-base. The pilot
+Phases 2 to 4 are done. Seven organisations moved their handbooks onto handbook-base. The pilot
 organisation also moved its brand onto brand-base and its design system onto design-system-base,
 in a repository of its own, and its product consumes both without own copies of the values
 ([history](history.md)).
 
-Next: the remaining organisation and then the brands and design systems of the others move one
-organisation at a time, all three bases in one go; finally this project handbook becomes a profile
-built with handbook-base.
+Next: one bundled release makes the handbooks leaner before anyone else moves
+([decision 0033](decisions/0033-short-core-pack-texts-and-calm-updates.md)): a short agents' core,
+texts of the reference setup in the catalogue instead of in every handbook, and one command for
+updates. Then the brands and design systems of the other organisations move, one organisation at a
+time; finally this project handbook becomes a profile built with handbook-base.
 
 What remains before publication:
 

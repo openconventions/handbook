@@ -22,3 +22,7 @@ All notable changes to this repository are documented here. The format follows
   consumers green, no longer a byte-identical build; the bases keep MUST and errors only for what
   breaks or harms without them. The roadmap shows the new gate and a shared release-notes tool for
   later.
+- Decision 0033: a short agents' core with a mark for core rules (changes part of decision 0031),
+  texts of packs in the catalogue instead of repeated amendments (confirms decision 0030), and
+  bundled releases with one update command. `AGENTS.md` names the release cadence, and the roadmap
+  says that seven organisations moved their handbooks.

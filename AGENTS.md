@@ -53,6 +53,9 @@ project management never goes there.
   `external/` with the neighbour's `dist/`), release the changed base (`## [X.Y.Z]` in its
   changelog, signed tag, GitHub release), pin the consumers to the new tag, and finally re-sync
   and rebuild Example Co (`scripts/sync`, `scripts/build`) and run its gate.
+- **Release cadence**: collect changes under "Unreleased" and release them together, about once a
+  month at most; every release is work in every organisation and its repositories. A security fix
+  is released at once ([decision 0033](docs/decisions/0033-short-core-pack-texts-and-calm-updates.md)).
 - **Gates**: decide on the real exit code of `nix develop path:$PWD --command scripts/check`,
   never on the last line of piped output. Run heavy gates one at a time.
 - **Commits**: signed, after `gitleaks git --staged --redact --no-banner`; in the owner's
