@@ -57,8 +57,9 @@ What remains before publication:
 
 - [ ] Repositories public, GitHub Pages for schemas and documentation (Astro Starlight)
 - [ ] Private vulnerability reporting enabled for every repository
+- [ ] Social preview image uploaded for every repository (GitHub offers it only once it is public)
 - [ ] Code of conduct with a contact chosen by the owner
 - [ ] Copyright holder line confirmed (`REUSE.toml`)
 - [x] Emoji style of the project's own pages decided
   ([decision 0034](decisions/0034-guided-emojis-and-one-look.md))
-- [ ] Release v0.1.0 of every base, then organisations switch vendir sources to Git tags
+- [x] Release v0.1.0 of every base, then organisations switch vendir sources to Git tags
