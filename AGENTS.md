@@ -36,6 +36,9 @@ project management never goes there.
   repository; examples use "Example Co" and `example.com`. Open standards, platforms and reference
   tools may be named. Material about the owner's own organisations lives outside all repositories
   in `../_private/`.
+- **One look.** Pages for people follow [the look of our pages](docs/look.md): the head and order
+  of a README, the logo and the emojis with their meaning; files for agents, specifications and
+  rules carry no emojis ([decision 0034](docs/decisions/0034-guided-emojis-and-one-look.md)).
 - **German texts** (translations, locales) use the generic masculine for people ("Designer",
   "Mitarbeiter"), without gender characters.
 - **The owner decides** publication (making repositories public) and anything outside these
@@ -53,6 +56,10 @@ project management never goes there.
   `external/` with the neighbour's `dist/`), release the changed base (`## [X.Y.Z]` in its
   changelog, signed tag, GitHub release), pin the consumers to the new tag, and finally re-sync
   and rebuild Example Co (`scripts/sync`, `scripts/build`) and run its gate.
+- **The brand** of the project is the repository `brand`, built with brand-base. The other
+  repositories vendor the logo from its release tag into `external/brand/` (`.github` into
+  `profile/external/brand/`), only for their pages; no `dist/` of a base contains it, so nothing
+  above waits for brand.
 - **Release cadence**: collect changes under "Unreleased" and release them together, about once a
   month at most; every release is work in every organisation and its repositories. A security fix
   is released at once ([decision 0033](docs/decisions/0033-short-core-pack-texts-and-calm-updates.md)).

@@ -26,3 +26,6 @@ All notable changes to this repository are documented here. The format follows
   texts of packs in the catalogue instead of repeated amendments (confirms decision 0030), and
   bundled releases with one update command. `AGENTS.md` names the release cadence, and the roadmap
   says that seven organisations moved their handbooks.
+- Decision 0034: guided emojis on pages for people, one look for every README, and the repository
+  `brand`, whose logo the others vendor. `docs/look.md` holds the look and the legend; the README,
+  the roadmap, the history and the index of the decisions follow it.

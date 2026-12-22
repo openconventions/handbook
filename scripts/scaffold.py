@@ -98,6 +98,8 @@ FLAKE = """{
             pkgs.git
             pkgs.gh
             pkgs.python3
+            # Vendoring the logo from the release of brand (vendir sync)
+            pkgs.vendir
             # The check gate (scripts/check)
             pkgs.reuse
             pkgs.editorconfig-checker
@@ -163,13 +165,16 @@ config:
   MD024:
     siblings_only: true
   MD033: false
+  # A README starts with the logo, then its title.
+  MD041:
+    allow_preamble: true
 """
 
 REUSE_TOML = """version = 1
 
 [[annotations]]
 path = ["**/*.md", "spec/**", "docs/**"]
-precedence = "aggregate"
+precedence = "closest"
 SPDX-FileCopyrightText = "2026 Open Conventions contributors"
 SPDX-License-Identifier = "CC-BY-4.0"
 
@@ -180,6 +185,8 @@ path = [
   "scripts/**",
   "src/**",
   "tests/**",
+  "vendir.yml",
+  "vendir.lock.yml",
   "flake.nix",
   "flake.lock",
   "VERSION",
@@ -192,7 +199,7 @@ path = [
   ".claude/**",
   "REUSE.toml",
 ]
-precedence = "aggregate"
+precedence = "closest"
 SPDX-FileCopyrightText = "2026 Open Conventions contributors"
 SPDX-License-Identifier = "Apache-2.0"
 """

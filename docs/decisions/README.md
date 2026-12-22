@@ -1,4 +1,4 @@
-# Decisions
+# 📝 Decisions
 
 Decisions about Open Conventions as a whole, in the minimal [MADR 4.0](https://adr.github.io/madr/)
 format. A decision is never edited to say something else; a new decision supersedes it.
@@ -24,7 +24,7 @@ format. A decision is never edited to say something else; a new decision superse
 | 0017 | [Pragmatic rules](0017-pragmatism.md) | accepted |
 | 0018 | [Private until proven](0018-publication.md) | accepted |
 | 0019 | [Compact rule IDs once before the first release](0019-compact-rule-ids-once.md) | accepted |
-| 0020 | [Emoji style](0020-emoji-style.md) | proposed |
+| 0020 | [Emoji style](0020-emoji-style.md) | proposed; for our own pages see 0034 |
 | 0021 | [One extension model and a kit of components](0021-extension-model-and-kit.md) | accepted |
 | 0022 | [Extension points in detail](0022-extension-points-in-detail.md) | accepted |
 | 0023 | [Licences of organisation texts and of the kit](0023-licences-of-organisation-texts-and-kit.md) | accepted |
@@ -38,3 +38,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0031 | [Contracts before the first release](0031-contracts-before-the-first-release.md) | accepted |
 | 0032 | [Phase 3 gate and less ceremony in the bases](0032-phase-3-gate-and-less-ceremony-in-the-bases.md) | accepted |
 | 0033 | [A short core, texts of packs and calm updates](0033-short-core-pack-texts-and-calm-updates.md) | accepted |
+| 0034 | [Guided emojis and one look for the pages for people](0034-guided-emojis-and-one-look.md) | accepted |

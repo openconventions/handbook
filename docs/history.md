@@ -1,9 +1,9 @@
-# History
+# 📅 History
 
 The finished steps of the [roadmap](roadmap.md), in the order they were done. The roadmap shows
 the current state and what comes next; the [decisions](decisions/README.md) record why.
 
-## Phase 1: bases v0
+## 📦 Phase 1: bases v0
 
 Gate: Example Co builds green with all three bases. Done on 2026-12-20.
 
@@ -51,10 +51,10 @@ Gate: Example Co builds green with all three bases. Done on 2026-12-20.
     [0028](decisions/0028-git-autonomy-levels.md), reviewed independently; Example Co green.
     Phase 1 is complete.
 
-## Phase 2: handbook
+## 📚 Phase 2: handbook
 
 Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-reference-kit.md). The
-open part of step 8 is in the [roadmap](roadmap.md#now).
+open part of step 8 is in the [roadmap](roadmap.md#-now).
 
 1. 2026-12-20: catalogue v0 in handbook-base, 73 rules in English and German: the general rules of
    the existing handbooks with parameters for what differs, the packs `governance` and

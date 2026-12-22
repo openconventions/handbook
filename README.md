@@ -1,20 +1,45 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="external/brand/logo/svg/open-conventions-logo-horizontal-color-on-dark.svg">
+  <img alt="Open Conventions" width="340"
+    src="external/brand/logo/svg/open-conventions-logo-horizontal-color-on-light.svg">
+</picture>
+
 # handbook
 
-How the Open Conventions project works: its decisions, its roadmap and the working agreements for
-people and agents.
+**How the Open Conventions project works.**<br>
+Decisions, roadmap and working agreements, for the people and agents who build it.
+
+[Roadmap](docs/roadmap.md) ·
+[Decisions](docs/decisions/README.md) ·
+[Open&nbsp;Conventions][open-conventions]
+
+</div>
+
+Do you want a handbook for your own organisation? Then start with [handbook-base].
+
+## 📖 Documentation
 
 | I want to … | Read |
 | --- | --- |
-| know where the project stands and what comes next | [docs/roadmap.md](docs/roadmap.md) |
-| see what has been done so far | [docs/history.md](docs/history.md) |
-| understand why something is the way it is | [docs/decisions/](docs/decisions/README.md) |
-| read the reviews and pilots behind the changes | [docs/reviews/](docs/reviews/) |
-| see what changed in this repository | [CHANGELOG.md](CHANGELOG.md) |
-| contribute as a person | [CONTRIBUTING.md](https://github.com/openconventions/.github/blob/main/CONTRIBUTING.md) in the repository `.github` |
-| work on Open Conventions as an AI agent | [AGENTS.md](AGENTS.md) |
+| see where the project stands | [Roadmap](docs/roadmap.md) |
+| see what is done | [History](docs/history.md) |
+| understand why something is the way it is | [Decisions](docs/decisions/README.md) |
+| read the reviews and pilots | [Reviews](docs/reviews/) |
+| write a page that looks like the others | [Look of our pages](docs/look.md) |
 
-## Licence
+## 🤝 Contribute
 
-Texts (Markdown, `docs/`) are licensed under CC BY 4.0, scripts and configuration under
-Apache-2.0, as stated in [`REUSE.toml`](REUSE.toml); the licence texts are in
-[`LICENSES/`](LICENSES/).
+People start with [how to contribute][contributing], AI agents with [AGENTS.md](AGENTS.md).
+`scripts/check` is the gate, in the Nix dev shell.
+
+## 📜 Licence
+
+Texts: CC BY 4.0. Scripts and configuration: Apache-2.0. The logo keeps
+[its own terms](LICENSES/LicenseRef-OpenConventions-Brand.txt). Details: [`REUSE.toml`](REUSE.toml).
+
+[open-conventions]: https://github.com/openconventions
+[handbook-base]: https://github.com/openconventions/handbook-base
+[contributing]: https://github.com/openconventions/.github/blob/main/CONTRIBUTING.md
