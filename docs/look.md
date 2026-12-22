@@ -36,7 +36,8 @@ build on brand-base, and no release waits for another.
 
 An emoji is a signpost: one meaning everywhere, from the list below.
 
-- **Where**: the profile, READMEs, contribution and security notes, the roadmap and pages in `docs/`.
+- **Where**: the profile, READMEs, contribution and security notes, the roadmap, pages in `docs/`
+  and the description of a repository on GitHub, which starts with one.
 - **How many**: one in the title, except where the logo stands above it, and one in every
   second-level heading. Otherwise only in table cells and list items, at most one each. Never in
   running text, and none from the third heading level down.
@@ -77,6 +78,9 @@ no variation selector (U+FE0F), which would end up in the link.
 | 🔜 | Next |
 | 🔭 | Later |
 | 📅 | History |
+| 👋 | Welcome, the organisation's profile |
+| 🏢 | The example organisation |
+| 🌿 | Our own logo, the oak leaf |
 
 Add a new emoji here before you use it.
 
