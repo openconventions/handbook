@@ -24,25 +24,26 @@ Phases 2 to 4 are done. All eight organisations are complete on the bases: their
 they have one their brand and their design system, with every repository that uses them
 ([history](history.md)). They all follow the current releases.
 
-The current releases carry what these moves showed: release notes of private repositories stay out of
-public pull requests, Git hooks run again after a move, an update names the duties a shorter text may
-lose, and one tool makes the releases ([decision 0035](decisions/0035-one-release-tool.md)).
+The current releases are the last ones with larger changes before the publication: clearer names, a
+pack of its own for work with AI agents, and what most organisations had added by themselves
+([decision 0037](decisions/0037-the-last-changes-before-publication.md)).
 
 The project follows its own standard: this handbook is a profile built with handbook-base, and all
-eight repositories follow it ([decision 0036](decisions/0036-the-project-follows-its-own-handbook.md)).
+its repositories follow it ([decision 0036](decisions/0036-the-project-follows-its-own-handbook.md)).
 
 The project has a logo and colours of its own: the repository `brand`, built with brand-base. Every
 repository shows them on its pages, which follow [one look](look.md).
 
 What remains before publication:
 
-- [ ] Checks of platform settings and of references between repositories
+- [ ] The organisations follow the last releases before publication
 - [ ] An adopter outside the owner's stack (no Nix, not the owner's agent, preferably not
   software) green ([decision 0031](decisions/0031-contracts-before-the-first-release.md))
 
 ## ✅ Phase 5 checklist
 
-- [ ] Repositories public, GitHub Pages for schemas and documentation (Astro Starlight)
+- [ ] Repositories public, GitHub Pages for schemas and documentation (the repository
+  `openconventions.github.io`, built with Astro Starlight)
 - [ ] Private vulnerability reporting enabled for every repository
 - [ ] GitHub shows a licence for every repository: it reads only a `LICENSE` file at the root, not
   `LICENSES/` and `REUSE.toml`

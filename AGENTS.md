@@ -45,6 +45,8 @@ before you change a base.
   repositories vendor the logo from its release tag into `external/brand/` (`.github` into
   `profile/external/brand/`), only for their pages; no `dist/` of a base contains it, so nothing
   above waits for brand.
+- **The website** is the repository `openconventions.github.io`. It takes its pages from the releases
+  of the bases, so raise their tags in its `vendir.yml` after a release; it writes no text of its own.
 - **Gates**: decide on the real exit code of `nix develop path:$PWD --command scripts/check`,
   never on the last line of piped output. Run heavy gates one at a time.
 - **Pilots** in an organisation's repositories run on branches `wip/open-conventions-pilot`, are never

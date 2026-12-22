@@ -1,7 +1,8 @@
 # The handbook profile of the Open Conventions project (external/handbook-base/spec/profiles.md): our own
 # standard, applied to ourselves. Rules of the catalogue come from handbook-base; what is particular to
 # this project is an own rule in rules/oc/ or an amendment in amend/ (decision 0036).
-packs = ["core", "software", "release", "oss", "brand", "reference"]
+release = "openconventions/handbook"   # the version of the release is in VERSION
+packs = ["core", "agents", "software", "release", "oss", "brand", "reference"]
 
 [standard]
 source = "external/handbook-base"   # the catalogue release, vendored by vendir (vendir.yml)
@@ -13,11 +14,9 @@ repositories = "https://github.com/openconventions"
 copyright = "2026 Open Conventions contributors"
 licence = "CC-BY-4.0"   # LICENSES/CC-BY-4.0.txt
 
-[release]
-name = "openconventions/handbook"   # the version of the release is in VERSION
-
 [params]
 git_autonomy = "merge"   # AGT-4; releases: the exception in exceptions.toml
+agent_user_data = "never"   # AGT-4; the project has none
 emoji_style = "guided"   # DOC-3; the legend: docs/look.md
 
 [areas]
@@ -28,6 +27,5 @@ X-OC = { key = "conventions", title = { en = "Changing the conventions" }, when 
 emoji = { handbook = "📚", agents = "🤖", working = "🎯", security = "🔒", documentation = "📖", repositories = "📦", code = "💻", git = "🌿", dependencies = "📥", releases = "🚢", brand = "🎨", open-source = "🌍", conventions = "🧭", deviations = "🔀", exceptions = "⏳", explanations = "💡", MUST = "❗", SHOULD = "📏" }
 
 [kit]
-# No update service yet: it starts with the publication (exceptions.toml, DEP-1). Decisions are only in
-# this repository (amend/DOC-7.en.md), so the others need no template for them.
-deselect = ["renovate-config", "renovate-pin", "renovate-preset", "decision-record"]
+# No update service yet: it starts with the publication (exceptions.toml, DEP-1).
+deselect = ["renovate-config", "renovate-pin", "renovate-preset", "dependency-maintenance"]
