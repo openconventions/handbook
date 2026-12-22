@@ -1,10 +1,20 @@
-# Vendored releases: the project's own brand, pinned to its tag.
+# Vendored releases, pinned to their tags: the catalogue this handbook is built from, the project's own
+# brand, and the handbook's own build, which this repository follows like every other one its release.
 apiVersion: vendir.k14s.io/v1alpha1
 kind: Config
 directories:
   - path: external
     contents:
+      - path: handbook-base
+        lazy: true
+        git:
+          url: https://github.com/openconventions/handbook-base.git
+          ref: v0.6.0
+        includePaths:
+          - dist/**/*
+        newRootPath: dist
       - path: brand
+        lazy: true
         git:
           url: https://github.com/openconventions/brand.git
           ref: v1.0.0
@@ -16,3 +26,6 @@ directories:
           - dist/logo/svg/open-conventions-logo-horizontal-color-on-light.svg
           - dist/logo/svg/open-conventions-logo-horizontal-color-on-dark.svg
         newRootPath: dist
+      - path: handbook
+        directory:
+          path: dist

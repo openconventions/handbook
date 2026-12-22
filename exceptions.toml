@@ -1,0 +1,15 @@
+# Deviations of Open Conventions from its handbook (external/handbook-base/spec/deviations.md).
+
+[[exception]]
+rule = "AGT-4"
+scope = ["*"]
+reason = "The owner's standing instruction of 2026-12-20: agents also tag and release in the repositories of this project. Making a repository public, and everything outside these repositories, still needs an instruction of its own."
+risk = "A faulty release reaches the organisations that adopt the bases."
+mitigation = "Consumers pin a tag and merge a new one by hand; the gate and an independent review come before a release, and a release never moves (REL-1)."
+approver = "Owner"
+granted = 2026-12-20
+
+[[explanation]]
+rule = "DEP-1"
+scope = ["*"]
+reason = "No update service runs while the repositories are private; pins are raised by hand with each release. It starts with the publication (docs/roadmap.md)."

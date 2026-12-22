@@ -1,0 +1,33 @@
+# The handbook profile of the Open Conventions project (external/handbook-base/spec/profiles.md): our own
+# standard, applied to ourselves. Rules of the catalogue come from handbook-base; what is particular to
+# this project is an own rule in rules/oc/ or an amendment in amend/ (decision 0036).
+packs = ["core", "software", "release", "oss", "brand", "reference"]
+
+[standard]
+source = "external/handbook-base"   # the catalogue release, vendored by vendir (vendir.yml)
+language = "en"
+
+[organisation]
+name = "Open Conventions"
+repositories = "https://github.com/openconventions"
+copyright = "2026 Open Conventions contributors"
+licence = "CC-BY-4.0"   # LICENSES/CC-BY-4.0.txt
+
+[release]
+name = "openconventions/handbook"   # the version of the release is in VERSION
+
+[params]
+git_autonomy = "merge"   # AGT-4; releases: the exception in exceptions.toml
+emoji_style = "guided"   # DOC-3; the legend: docs/look.md
+markdown_max_line_length = "100"   # editorconfig: as .markdownlint-cli2.yaml
+
+[areas]
+X-OC = { key = "conventions", title = { en = "Changing the conventions" }, when = { en = "change a rule, a specification, a schema, a tool, the kit or an example of Open Conventions" } }
+
+[settings.docs]
+# The emojis of the pages that the build writes (dist/docs/); docs/look.md lists the same ones.
+emoji = { handbook = "📚", agents = "🤖", working = "🎯", security = "🔒", documentation = "📖", repositories = "📦", code = "💻", git = "🌿", dependencies = "📥", releases = "🚢", brand = "🎨", open-source = "🌍", conventions = "🧭", deviations = "🔀", exceptions = "⏳", explanations = "💡", MUST = "❗", SHOULD = "📏" }
+
+[kit]
+# No update service yet: it starts with the publication (exceptions.toml, DEP-1).
+deselect = ["renovate-config", "renovate-pin", "renovate-preset"]

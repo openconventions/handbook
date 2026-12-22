@@ -6,8 +6,16 @@ All notable changes to this repository are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-22
+
+The first release. The handbook of the project is built with handbook-base 0.6.0 and vendored by the
+project's repositories.
+
 ### Added
 
+- The handbook as a profile: packs `core`, `software`, `release`, `oss`, `brand` and `reference`, four
+  own rules (`X-OC-1` to `X-OC-4`) and amendments with what is particular to this project (decision
+  0036).
 - Repository scaffold: dev shell, check gate, licences (REUSE), agent instructions.
 - Decisions 0001 to 0028 (MADR), the roadmap and the working agreements for agents.
 

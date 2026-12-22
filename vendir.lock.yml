@@ -1,11 +1,21 @@
 apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
-  - git:
+  - configDigest: 4895bacca8e9e30a4ac675d5e23e978091e164fa59e016333eb80652d56f5dc0
+    git:
+      commitTitle: 'chore(release): 0.6.0...'
+      sha: aee449768bd4b9479fb18637f7c118edf8f81eba
+      tags:
+      - v0.6.0
+    path: handbook-base
+  - configDigest: 8160035a1e99795136f8d978ade9cfa80be292c7b84d498b52f9e96dadeaea77
+    git:
       commitTitle: 'feat(brand): release the Open Conventions identity v1.0.0...'
       sha: e3567938ba2048a3e482f2dadd5848952aa34d9f
       tags:
       - v1.0.0
     path: brand
+  - directory: {}
+    path: handbook
   path: external
 kind: LockConfig
