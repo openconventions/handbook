@@ -102,3 +102,15 @@ open part of step 8 is in the [roadmap](roadmap.md#-now).
   decided; its product consumes both, and screenshots before and after are pixel-identical.
 - Before that, the bases dropped needless strictness (decision 0032): MUST rules and errors only
   where something breaks or harm follows.
+
+### Phases 3 and 4, the other organisations (2026-12-22)
+
+- handbook-base 0.5.0 made the handbooks leaner (decision 0033): a short agents' core, texts of the
+  reference setup in the catalogue instead of in every handbook, one command for updates.
+- Seven organisations finished: five brands and three design systems moved with them. An organisation
+  without a product that shows its brand got no design system.
+- The project got its own logo and colours (`brand`) and one look for the pages for people
+  (decision 0034).
+- The points collected during the moves went into one release of all bases: common 0.4.0,
+  handbook-base 0.6.0, brand-base 0.3.0 and design-system-base 0.4.0. The common release tool
+  published them, except for the examples, which have no release.

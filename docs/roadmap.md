@@ -20,16 +20,16 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 
 ## 🎯 Now
 
-Phases 2 to 4 are done. Seven organisations moved their handbooks onto handbook-base. The pilot
-organisation also moved its brand onto brand-base and its design system onto design-system-base,
-in a repository of its own, and its product consumes both without own copies of the values
-([history](history.md)).
+Phases 2 to 4 are done. Seven organisations are complete on the bases: their handbooks, and where they
+have one their brand and their design system, with every repository that uses them
+([history](history.md)). The eighth and last one moves in one go, when the redesign of its product is
+finished. Before that, the seven take over the current releases, calmly and one after the other.
 
-handbook-base 0.5.0 makes the handbooks leaner
-([decision 0033](decisions/0033-short-core-pack-texts-and-calm-updates.md)): a short agents' core,
-texts of the reference setup in the catalogue instead of in every handbook, and one command for
-updates. Now the brands and design systems of the other organisations move, one organisation at a
-time; finally this project handbook becomes a profile built with handbook-base.
+The current releases carry what these moves showed: release notes of private repositories stay out of
+public pull requests, Git hooks run again after a move, an update names the duties a shorter text may
+lose, and one tool makes the releases ([decision 0035](decisions/0035-one-release-tool.md)).
+
+Finally this project handbook becomes a profile built with handbook-base.
 
 The project has a logo and colours of its own: the repository `brand`, built with brand-base. Every
 repository shows them on its pages, which follow [one look](look.md).
@@ -39,19 +39,6 @@ What remains before publication:
 - [ ] Checks of platform settings and of references between repositories
 - [ ] An adopter outside the owner's stack (no Nix, not the owner's agent, preferably not
   software) green ([decision 0031](decisions/0031-contracts-before-the-first-release.md))
-
-## 🔜 Next
-
-- Phase 3: the brand pipeline, adopted brand by brand; consumers move to `dist/**` plus `usage`.
-  The bases keep MUST and errors for what breaks or harms without them, everything else is a
-  recommendation or a warning ([decision 0032](decisions/0032-phase-3-gate-and-less-ceremony-in-the-bases.md)).
-- Phase 4: the vocabulary applied per organisation; products move to their design system one by
-  one with a drift test.
-
-## 🔭 Later
-
-- A shared tool for release notes (tag from `VERSION`, notes from the changelog section, the
-  archive from `dist/`), once a second organisation needs one besides the bases.
 
 ## ✅ Phase 5 checklist
 
