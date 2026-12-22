@@ -6,6 +6,25 @@ All notable changes to this repository are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-22
+
+### Migration
+
+- A repository that audits itself with this release now also runs the checks of the kit. Fix what
+  they find, or explain the rule in `repository.toml`.
+- `.editorconfig` belongs to the repository: replace a link into `external/handbook/` by a copy.
+
+### Added
+
+- The pack `agents`, which holds the rules for AI agents since handbook-base 0.7.0.
+- Pages about creating a repository.
+- [Decision 0037](docs/decisions/0037-the-last-changes-before-publication.md): the last changes before
+  publication.
+
+### Changed
+
+- Built with handbook-base 0.7.0.
+
 ## [0.1.1] - 2026-12-22
 
 ### Changed

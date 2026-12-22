@@ -41,3 +41,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0034 | [Guided emojis and one look for the pages for people](0034-guided-emojis-and-one-look.md) | accepted |
 | 0035 | [One release tool, vendored with the bases](0035-one-release-tool.md) | accepted |
 | 0036 | [The project follows its own handbook](0036-the-project-follows-its-own-handbook.md) | accepted |
+| 0037 | [The last changes before publication](0037-the-last-changes-before-publication.md) | accepted |

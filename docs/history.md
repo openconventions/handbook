@@ -121,3 +121,10 @@ open part of step 8 is in the [roadmap](roadmap.md#-now).
 
 - This handbook became a profile built with handbook-base (decision 0036), and the seven other
   repositories follow its release. The audit of all eight is green. One check gate serves them all.
+
+### The last changes before publication (2026-12-22)
+
+- A check of all bases, organisations and documents led to one more bundled release
+  (decision 0037): common 0.5.0, handbook-base 0.7.0, brand-base 0.4.0 and design-system-base 0.5.0.
+  The self-audit now really runs the checks of the kit.
+- The project got a documentation website, built from the releases.
