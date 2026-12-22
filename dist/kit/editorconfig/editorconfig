@@ -20,7 +20,7 @@ indent_style = tab
 end_of_line = crlf
 
 [*.md]
-max_line_length = 100
+max_line_length = off
 
 # Vendored releases must keep their bytes, or they no longer verify against their manifest.
 [{external/**,vendir.lock.yml}]

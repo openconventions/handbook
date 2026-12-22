@@ -1,7 +1,7 @@
 {
   "release": {
     "name": "openconventions/handbook",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "standard": {
     "name": "openconventions/handbook-base",
@@ -173,33 +173,6 @@
       ]
     },
     {
-      "id": "decision-record",
-      "origin": "catalogue",
-      "kind": "template",
-      "pack": "core",
-      "description": "A template for one decision record: context, options, decision and consequences.",
-      "licence": "CC0-1.0",
-      "applies_to": {
-        "kind": [
-          "all"
-        ],
-        "visibility": [
-          "all"
-        ]
-      },
-      "implements": [
-        "DOC-7"
-      ],
-      "delivery": "scaffold",
-      "options": {},
-      "targets": [
-        {
-          "source": "kit/decision-record/template.md",
-          "path": "docs/decisions/template.md"
-        }
-      ]
-    },
-    {
       "id": "deny-rules",
       "origin": "catalogue",
       "kind": "check",
@@ -241,7 +214,7 @@
       "implements": [],
       "delivery": "reference",
       "options": {
-        "markdown_max_line_length": "100"
+        "markdown_max_line_length": "off"
       },
       "targets": [
         {
