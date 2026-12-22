@@ -6,6 +6,23 @@ All notable changes to this repository are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-23
+
+### Added
+
+- [Decision 0038](docs/decisions/0038-what-the-project-can-stand-behind.md): what the project can stand
+  behind.
+
+### Changed
+
+- Built with handbook-base 0.8.0.
+- WORK-3 and the exception for AGT-4 say what happens: an independent review comes before every release
+  that is more than a correction.
+
+### Removed
+
+- The internal review reports in `docs/reviews/`.
+
 ## [0.2.0] - 2026-12-22
 
 ### Migration

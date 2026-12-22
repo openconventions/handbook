@@ -28,7 +28,6 @@ Do you want a handbook for your own organisation? Then start with [handbook-base
 | see where the project stands | [Roadmap](docs/roadmap.md) |
 | see what is done | [History](docs/history.md) |
 | understand why something is the way it is | [Decisions](docs/decisions/README.md) |
-| read the reviews and pilots | [Reviews](docs/reviews/) |
 | write a page that looks like the others | [Look of our pages](docs/look.md) |
 
 ## 🤝 Contribute

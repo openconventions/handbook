@@ -50,8 +50,8 @@ before you change a base.
 - **Gates**: decide on the real exit code of `nix develop path:$PWD --command scripts/check`,
   never on the last line of piped output. Run heavy gates one at a time.
 - **Pilots** in an organisation's repositories run on branches `wip/open-conventions-pilot`, are never
-  merged, and report outside the repositories (`../_private/`), with a neutral summary in
-  `docs/reviews/`.
+  merged, and report outside the repositories (`../_private/`), with a neutral line in
+  `docs/history.md`.
 
 ## Deviations from the handbook
 

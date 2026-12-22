@@ -1,12 +1,12 @@
 apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
-  - configDigest: 12feddcb1b1841f94473258d3e8c358bfae045319f1fdd5f0e4760cacbbb1451
+  - configDigest: 0ea406a8ee1093d81699534e8b3e86c468d3aaa432ac49cce1687cbfebc3a710
     git:
-      commitTitle: 'feat!: release 0.7.0, the last changes before publication (#2)...'
-      sha: 19479c9f00fdd810cee7a9232a4a91a46f76857d
+      commitTitle: 'feat: release 0.8.0, what the project can stand behind (#7)...'
+      sha: 6b472a04cafb9ad7500032c2d2087729bf8dabe7
       tags:
-      - v0.7.0
+      - v0.8.0
     path: handbook-base
   - configDigest: 6b387c8115c54020ad5ef1bf8dee0f37fe211de973df1fc25317623a3d9ec665
     git:
