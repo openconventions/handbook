@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# The handbook itself: the vendored releases, the profile, the release in dist/, the kit and the
+# audit of this repository. Called by scripts/check.
+set -euo pipefail
+handbook=external/handbook-base/tools/handbook.py
+
+for release in external/*/; do
+  python3 external/handbook-base/tools/oc_release.py verify --vendir vendir.yml "${release%/}"
+done
+python3 "$handbook" check .
+python3 "$handbook" build . --check
+python3 "$handbook" apply . --check
+python3 "$handbook" audit . . --strict

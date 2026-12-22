@@ -10,7 +10,7 @@
 # handbook
 
 **How the Open Conventions project works.**<br>
-Decisions, roadmap and working agreements, for the people and agents who build it.
+Rules, decisions and roadmap, for the people and agents who build it.
 
 [Roadmap](docs/roadmap.md) ·
 [Decisions](docs/decisions/README.md) ·
@@ -24,6 +24,7 @@ Do you want a handbook for your own organisation? Then start with [handbook-base
 
 | I want to … | Read |
 | --- | --- |
+| know the rules of the project | [Handbook](dist/docs/handbook.md) |
 | see where the project stands | [Roadmap](docs/roadmap.md) |
 | see what is done | [History](docs/history.md) |
 | understand why something is the way it is | [Decisions](docs/decisions/README.md) |

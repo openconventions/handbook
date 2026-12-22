@@ -20,17 +20,16 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 
 ## 🎯 Now
 
-Phases 2 to 4 are done. Seven organisations are complete on the bases: their handbooks, and where they
-have one their brand and their design system, with every repository that uses them
-([history](history.md)). They all follow the
-current releases. The eighth and last one is moved except for its product, which follows when its
-redesign is finished.
+Phases 2 to 4 are done. All eight organisations are complete on the bases: their handbooks, and where
+they have one their brand and their design system, with every repository that uses them
+([history](history.md)). They all follow the current releases.
 
 The current releases carry what these moves showed: release notes of private repositories stay out of
 public pull requests, Git hooks run again after a move, an update names the duties a shorter text may
 lose, and one tool makes the releases ([decision 0035](decisions/0035-one-release-tool.md)).
 
-Finally this project handbook becomes a profile built with handbook-base.
+This handbook is a profile built with handbook-base now, and the project's other repositories follow
+it one after the other ([decision 0036](decisions/0036-the-project-follows-its-own-handbook.md)).
 
 The project has a logo and colours of its own: the repository `brand`, built with brand-base. Every
 repository shows them on its pages, which follow [one look](look.md).

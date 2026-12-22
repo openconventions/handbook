@@ -62,14 +62,14 @@ no variation selector (U+FE0F), which would end up in the link.
 | 🎨 | Brand, colours and look |
 | 🧩 | Design system |
 | 🧰 | Reference tools and shared code |
-| 💻 | Commands |
+| 💻 | Commands and code |
 | 📁 | Files |
 | 📥 | Needs, install, bring in |
 | ✅ | Checks, done |
 | 🔍 | Audit and review |
 | 🔄 | Update, repeat for others |
 | 📱 | Products and platforms |
-| 🌍 | Languages |
+| 🌍 | Languages, open to everyone |
 | ♿ | Accessibility |
 | 🔒 | Security |
 | 💡 | Idea, proposal, reason |
@@ -81,6 +81,18 @@ no variation selector (U+FE0F), which would end up in the link.
 | 👋 | Welcome, the organisation's profile |
 | 🏢 | The example organisation |
 | 🌿 | Our own logo, the oak leaf |
+
+The pages that the handbook build writes use the same list and a few more of their own:
+
+| Emoji | Meaning |
+| --- | --- |
+| 🤖 | Agents and permissions |
+| 🌿 | Git |
+| 🚢 | Releases and CI |
+| 🔀 | Deviations |
+| ⏳ | Exceptions |
+| ❗ | A `MUST` rule |
+| 📏 | A `SHOULD` rule |
 
 Add a new emoji here before you use it.
 

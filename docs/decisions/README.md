@@ -40,3 +40,4 @@ format. A decision is never edited to say something else; a new decision superse
 | 0033 | [A short core, texts of packs and calm updates](0033-short-core-pack-texts-and-calm-updates.md) | accepted |
 | 0034 | [Guided emojis and one look for the pages for people](0034-guided-emojis-and-one-look.md) | accepted |
 | 0035 | [One release tool, vendored with the bases](0035-one-release-tool.md) | accepted |
+| 0036 | [The project follows its own handbook](0036-the-project-follows-its-own-handbook.md) | accepted |

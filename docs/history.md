@@ -114,3 +114,9 @@ open part of step 8 is in the [roadmap](roadmap.md#-now).
 - The points collected during the moves went into one release of all bases: common 0.4.0,
   handbook-base 0.6.0, brand-base 0.3.0 and design-system-base 0.4.0. The common release tool
   published them, except for the examples, which have no release.
+- The eighth organisation finished with its product, whose redesign had to come first. Its brand and
+  design system moved with its handbook; before and after, 128 pages of the product look the same.
+
+### The project follows its own handbook (2026-12-22)
+
+- This handbook became a profile built with handbook-base (decision 0036).
