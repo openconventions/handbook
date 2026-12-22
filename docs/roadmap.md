@@ -45,8 +45,10 @@ What remains before publication:
 - [ ] Repositories public, GitHub Pages for schemas and documentation (the repository
   `openconventions.github.io`, built with Astro Starlight)
 - [ ] Private vulnerability reporting enabled for every repository
-- [ ] GitHub shows a licence for every repository: it reads only a `LICENSE` file at the root, not
-  `LICENSES/` and `REUSE.toml`
+- [ ] The main branch of every repository protected against direct pushes and deletion (GitHub
+  offers it on the free plan only for public repositories)
+- [x] GitHub shows a licence for every repository: it reads only a `LICENSE` file at the root, not
+  `LICENSES/` and `REUSE.toml`. `brand` has none, because its artwork is reserved
 - [ ] Social preview image uploaded for every repository (GitHub offers it only once it is public)
 - [ ] Code of conduct with a contact chosen by the owner
 - [ ] Copyright holder line confirmed (`REUSE.toml`)

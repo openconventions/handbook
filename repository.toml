@@ -2,5 +2,5 @@
 # follows its own handbook like every other repository.
 name = "handbook"
 kind = ["docs"]
-# Written for the public and held to its rules, although GitHub still keeps the repository private.
+# The rules for public repositories apply here.
 visibility = "public"
