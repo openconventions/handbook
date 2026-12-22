@@ -22,8 +22,9 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 
 Phases 2 to 4 are done. Seven organisations are complete on the bases: their handbooks, and where they
 have one their brand and their design system, with every repository that uses them
-([history](history.md)). The eighth and last one moves in one go, when the redesign of its product is
-finished. Before that, the seven take over the current releases, calmly and one after the other.
+([history](history.md)). They all follow the
+current releases. The eighth and last one is moved except for its product, which follows when its
+redesign is finished.
 
 The current releases carry what these moves showed: release notes of private repositories stay out of
 public pull requests, Git hooks run again after a move, an update names the duties a shorter text may
