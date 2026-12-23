@@ -53,8 +53,7 @@ Gate: Example Co builds green with all three bases. Done on 2026-12-20.
 
 ## 📚 Phase 2: handbook
 
-Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-reference-kit.md). The
-open part of step 8 is in the [roadmap](roadmap.md#-now).
+Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-reference-kit.md).
 
 1. 2026-12-20: catalogue v0 in handbook-base, 73 rules in English and German: the general rules of
    the existing handbooks with parameters for what differs, the packs `governance` and
@@ -134,3 +133,10 @@ open part of step 8 is in the [roadmap](roadmap.md#-now).
 - Every rule and page was checked for its origin and its claims
   ([decision 0038](decisions/0038-what-the-project-can-stand-behind.md)): handbook-base 0.8.0,
   brand-base 0.5.0 and design-system-base 0.6.0.
+
+### Trial runs (2026-12-23)
+
+- An invented garden club by hand and an invented studio with an agent adopted the bases without
+  Nix; two reviews read everything as strangers would ([decision
+  0039](decisions/0039-trial-runs-before-the-publication.md)): common 0.5.1, handbook-base 0.9.0,
+  brand-base 0.5.1 and design-system-base 0.6.1.

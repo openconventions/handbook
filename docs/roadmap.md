@@ -2,8 +2,8 @@
 
 As of 2026-12-23.
 
-Open Conventions is built privately and published only after it works in at least two
-organisations. Each phase ends at a gate. The finished steps are in the [history](history.md); the
+Open Conventions was built privately until it worked in at least two organisations. Each phase ends
+at a gate. The finished steps are in the [history](history.md); the
 [decisions](decisions/README.md) record why the project looks the way it does.
 
 - ✅ done
@@ -20,13 +20,12 @@ organisations. Each phase ends at a gate. The finished steps are in the [history
 
 ## 🎯 Now
 
-Phases 2 to 4 are done. All eight organisations are complete on the bases: their handbooks, and where
-they have one their brand and their design system, with every repository that uses them
-([history](history.md)). They follow handbook-base 0.7 and take 0.8 with their next update.
+Phases 2 to 4 are done. Eight organisations use the bases for their handbooks, and where they have
+one for their brand and their design system ([history](history.md)). All of them belong to the
+maintainer's own circle; nobody else has adopted the bases yet.
 
-The last larger changes before the publication are done: clearer names, a pack of its own for work with
-AI agents ([decision 0037](decisions/0037-the-last-changes-before-publication.md)), and a check whether
-every sentence holds ([decision 0038](decisions/0038-what-the-project-can-stand-behind.md)).
+Two trial runs with invented organisations and a review by fresh eyes came before the publication
+([decision 0039](decisions/0039-trial-runs-before-the-publication.md)).
 
 The project follows its own standard: this handbook is a profile built with handbook-base, and all
 its repositories follow it ([decision 0036](decisions/0036-the-project-follows-its-own-handbook.md)).
@@ -34,13 +33,12 @@ its repositories follow it ([decision 0036](decisions/0036-the-project-follows-i
 The project has a logo and colours of its own: the repository `brand`, built with brand-base. Every
 repository shows them on its pages, which follow [one look](look.md).
 
-What remains before publication:
+What comes next:
 
-- [x] The organisations follow the last releases before publication
-- [ ] An adopter outside the owner's stack (no Nix, not the owner's agent, preferably not
-  software) green ([decision 0031](decisions/0031-contracts-before-the-first-release.md))
+- [ ] The first adopter outside the maintainer's circle, best without Nix and without software
+- [ ] What they find goes into the bases, and then version 1.0
 
-## ✅ Phase 5 checklist
+## 🎯 Phase 5 checklist
 
 - [ ] Repositories public, GitHub Pages for schemas and documentation (the repository
   `openconventions.github.io`, built with Astro Starlight)

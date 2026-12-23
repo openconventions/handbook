@@ -6,6 +6,19 @@ All notable changes to this repository are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-23
+
+### Added
+
+- [Decision 0039](docs/decisions/0039-trial-runs-before-the-publication.md): trial runs before the
+  publication.
+
+### Changed
+
+- Built with handbook-base 0.9.0.
+- The roadmap and the deviations read right in public: who uses the bases so far, and what comes
+  next.
+
 ## [0.3.0] - 2026-12-23
 
 ### Added
