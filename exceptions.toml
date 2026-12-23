@@ -12,4 +12,4 @@ granted = 2026-12-20
 [[explanation]]
 rule = "DEP-1"
 scope = ["*"]
-reason = "No update service runs while the repositories are private; pins are raised by hand with each release. It starts with the publication (docs/roadmap.md)."
+reason = "No update service runs in these repositories yet; pins are raised by hand with each release."
