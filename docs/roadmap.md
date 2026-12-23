@@ -35,15 +35,17 @@ repository shows them on its pages, which follow [one look](look.md).
 
 What comes next:
 
+- [ ] The documentation website goes online
 - [ ] The first adopter outside the maintainer's circle, best without Nix and without software
 - [ ] What they find goes into the bases, and then version 1.0
 
 ## 🎯 Phase 5 checklist
 
-- [ ] Repositories public, GitHub Pages for schemas and documentation (the repository
-  `openconventions.github.io`, built with Astro Starlight)
-- [ ] Private vulnerability reporting enabled for every repository
-- [ ] The main branch of every repository protected against direct pushes and deletion (GitHub
+- [x] Repositories public (2026-12-23)
+- [ ] GitHub Pages for schemas and documentation (the repository `openconventions.github.io`, built
+  with Astro Starlight); until then its addresses lead nowhere
+- [x] Private vulnerability reporting enabled for every repository
+- [x] The main branch of every repository protected against direct pushes and deletion (GitHub
   offers it on the free plan only for public repositories)
 - [x] GitHub shows a licence for every repository: it reads only a `LICENSE` file at the root, not
   `LICENSES/` and `REUSE.toml`. `brand` has none, because its artwork is reserved

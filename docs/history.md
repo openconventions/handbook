@@ -140,3 +140,7 @@ Decided in [decision 0029](decisions/0029-phase-2-gate-catalogue-v0-and-referenc
   Nix; two reviews read everything as strangers would ([decision
   0039](decisions/0039-trial-runs-before-the-publication.md)): common 0.5.1, handbook-base 0.9.0,
   brand-base 0.5.1 and design-system-base 0.6.1.
+
+### Publication (2026-12-23)
+
+- All nine repositories are public. The documentation website follows later.
