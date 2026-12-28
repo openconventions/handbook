@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; the two parameters were dropped before 1.0"
 date: 2026-12-19
 ---
 

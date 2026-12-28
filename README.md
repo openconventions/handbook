@@ -35,6 +35,9 @@ Do you want a handbook for your own organisation? Then start with [handbook-base
 People start with [how to contribute][contributing], AI agents with [AGENTS.md](AGENTS.md).
 `scripts/check` is the gate, in the Nix dev shell.
 
+`scripts/release` makes the release of the version in `VERSION`: `--dry-run` tries it, and only
+`--publish` pushes the tag and publishes.
+
 ## 📜 Licence
 
 Texts: CC BY 4.0. Scripts and configuration: Apache-2.0. The logo keeps

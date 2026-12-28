@@ -1,6 +1,6 @@
 # 🎯 Roadmap
 
-As of 2026-12-23.
+As of 2026-12-28.
 
 Open Conventions was built privately until it worked in at least two organisations. Each phase ends
 at a gate. The finished steps are in the [history](history.md); the
@@ -35,7 +35,8 @@ repository shows them on its pages, which follow [one look](look.md).
 
 What comes next:
 
-- [ ] The documentation website goes online
+- [ ] The documentation website goes online, once it says who provides it and what happens to the
+  data of its visitors
 - [ ] The first adopter outside the maintainer's circle, best without Nix and without software
 - [ ] What they find goes into the bases, and then version 1.0
 
@@ -43,13 +44,17 @@ What comes next:
 
 - [x] Repositories public (2026-12-23)
 - [ ] GitHub Pages for schemas and documentation (the repository `openconventions.github.io`, built
-  with Astro Starlight); until then its addresses lead nowhere
+  with Astro Starlight); until then its addresses lead nowhere, and our pages link to the
+  documentation in the repositories instead
 - [x] Private vulnerability reporting enabled for every repository
+- [x] Security alerts, secret scanning and push protection on, tags `v*` protected and actions only
+  by commit ([decision 0040](decisions/0040-after-the-publication.md))
+- [ ] The Renovate App has access to the repositories
 - [x] The main branch of every repository protected against direct pushes and deletion (GitHub
   offers it on the free plan only for public repositories)
 - [x] GitHub shows a licence for every repository: it reads only a `LICENSE` file at the root, not
   `LICENSES/` and `REUSE.toml`. `brand` has none, because its artwork is reserved
-- [ ] Social preview image uploaded for every repository (GitHub offers it only once it is public)
+- [x] Social preview image uploaded for every repository (GitHub offers it only once it is public)
 - [x] Code of conduct: none while only the maintainers take part, and never with a contact address
   ([decision 0038](decisions/0038-what-the-project-can-stand-behind.md))
 - [x] Copyright holder line confirmed: "2026 Open Conventions contributors"

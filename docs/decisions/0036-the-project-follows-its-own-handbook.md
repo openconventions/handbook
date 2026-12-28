@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; update service, see 0040"
 date: 2026-12-22
 ---
 

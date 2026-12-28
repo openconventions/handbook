@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; what agents may read is in `AGT-4` now"
 date: 2026-12-19
 ---
 

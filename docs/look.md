@@ -80,7 +80,7 @@ no variation selector (U+FE0F), which would end up in the link.
 | 📅 | History |
 | 👋 | Welcome, the organisation's profile |
 | 🏢 | The example organisation |
-| 🌿 | Our own logo, the oak leaf |
+| 🌐 | The documentation website |
 
 The pages that the handbook build writes use the same list and a few more of their own:
 

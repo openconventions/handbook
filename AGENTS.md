@@ -14,8 +14,10 @@ before you change a base.
 - `python3 external/handbook-base/tools/handbook.py build .` – renews `dist/` after a change to
   `handbook.toml`, `exceptions.toml`, `rules/`, `amend/`, `VERSION` or `CHANGELOG.md`; then
   `vendir sync` and `python3 external/handbook-base/tools/handbook.py apply .`.
-- `python3 ../common/dist/tools/oc_publish.py . --publish --title handbook` – tags and publishes
-  the release after the gate; without `--publish` it changes nothing on GitHub.
+- `scripts/release` – makes the release of the version in `VERSION` after the gate; `--dry-run`
+  tries it, and only `--publish` pushes the tag and publishes.
+- `scripts/check-links` – requests every outside link in the pages of all repositories (network);
+  the workflow `links` runs it every week.
 - A new repository of the project starts with `handbook.py init-repository` and
   `handbook.py apply`; it copies `scripts/check` from here, which is the same file in every
   repository.
@@ -47,8 +49,10 @@ before you change a base.
   above waits for brand.
 - **The website** is the repository `openconventions.github.io`. It takes its pages from the releases
   of the bases, so raise their tags in its `vendir.yml` after a release; it writes no text of its own.
-- **Gates**: decide on the real exit code of `nix develop path:$PWD --command scripts/check`,
-  never on the last line of piped output. Run heavy gates one at a time.
+- **Gates**: decide on the real exit code of `nix develop --command scripts/check`, never on the
+  last line of piped output. Run `git add -N` for new files before it, as Nix sees only what Git
+  knows; a `path:` flake would copy ignored files such as `.env` into the Nix store. Run heavy gates
+  one at a time.
 - **Pilots** in an organisation's repositories run on branches `wip/open-conventions-pilot`, are never
   merged, and report outside the repositories (`../_private/`), with a neutral line in
   `docs/history.md`.
