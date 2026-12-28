@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; one core line for each rule, see 0033; gate of publication, see 0039"
 date: 2026-12-20
 ---
 

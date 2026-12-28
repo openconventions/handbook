@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; no code of conduct, see 0038; gate, see 0039"
 date: 2026-12-19
 ---
 

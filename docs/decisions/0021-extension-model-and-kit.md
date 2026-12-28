@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; no own packs, see 0022"
 date: 2026-12-19
 ---
 

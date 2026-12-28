@@ -1,13 +1,13 @@
 apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
-  - configDigest: 9ee38e36c025fe2708244d734a72c0bede3c92b5158e78a7dee2eddc3570dbda
+  - configDigest: ee114e636c9e07b35780d3bf3d365fe52722e8a462c2cd2653be3e6fd0517acc
     git:
-      commitTitle: 'feat!: act on the trial adoptions and reviews before the publication
-        (#9)...'
-      sha: a3e41d76031bc9273da19f67e8b00e8b99f36a12
+      commitTitle: 'fix: close gaps in the checks of the kit and in automatic merging
+        (#16)...'
+      sha: a2624949642dcf74831218cbd284b1ed5e27150d
       tags:
-      - v0.9.0
+      - v0.10.0
     path: handbook-base
   - configDigest: 6b387c8115c54020ad5ef1bf8dee0f37fe211de973df1fc25317623a3d9ec665
     git:

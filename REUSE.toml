@@ -18,6 +18,7 @@ path = [
   "tests/**",
   "flake.nix",
   "flake.lock",
+  "renovate.json",
   "VERSION",
   "handbook.toml",
   "exceptions.toml",

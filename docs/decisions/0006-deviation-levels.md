@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; refined by 0032"
 date: 2026-12-19
 ---
 

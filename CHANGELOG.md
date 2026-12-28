@@ -6,6 +6,28 @@ All notable changes to this repository are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-28
+
+What a review of all repositories found.
+
+### Added
+
+- [Decision 0040](docs/decisions/0040-after-the-publication.md): what changes after the publication.
+- An amendment of AGT-4: an agent merges a pull request from outside only after the owner said so.
+- The Renovate components of the kit, with the preset the repositories extend.
+- `scripts/release` makes the release with the vendored release tool, and the workflow `links`
+  requests every outside link of the project once a week.
+
+### Changed
+
+- Built with handbook-base 0.10.0. Repositories take over the new deny rules of the kit for Claude
+  Code by hand.
+- WORK-3: an independent review comes before a release of every repository, not only of a base, and
+  the release library, the release tool and the kit get a second look too.
+- The gate lints Nix, shell and Python (CODE-3). Two explanations are new, CODE-3 and DOC-6, and the
+  one for DEP-1 is gone, because the update service runs now.
+- Older decisions name the later ones that changed them, in the index and in the record itself.
+
 ## [0.4.0] - 2026-12-23
 
 ### Added

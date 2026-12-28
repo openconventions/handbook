@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; `treefmt`, diffoscope and Scorecard were never introduced, linters see 0040"
 date: 2026-12-19
 ---
 

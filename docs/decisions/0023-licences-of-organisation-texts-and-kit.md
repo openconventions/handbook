@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; the kit is CC0-1.0, see 0031"
 date: 2026-12-20
 ---
 

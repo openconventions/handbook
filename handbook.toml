@@ -25,7 +25,3 @@ X-OC = { key = "conventions", title = { en = "Changing the conventions" }, when 
 [settings.docs]
 # The emojis of the pages that the build writes (dist/docs/); docs/look.md lists the same ones.
 emoji = { handbook = "📚", agents = "🤖", working = "🎯", security = "🔒", documentation = "📖", repositories = "📦", code = "💻", git = "🌿", dependencies = "📥", releases = "🚢", brand = "🎨", open-source = "🌍", conventions = "🧭", deviations = "🔀", exceptions = "⏳", explanations = "💡", MUST = "❗", SHOULD = "📏" }
-
-[kit]
-# No update service yet: it starts with the publication (exceptions.toml, DEP-1).
-deselect = ["renovate-config", "renovate-pin", "renovate-preset", "dependency-maintenance"]

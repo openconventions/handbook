@@ -2,6 +2,7 @@
 
 [[exception]]
 rule = "AGT-4"
+revision = 6
 scope = ["*"]
 reason = "The owner's standing instruction of 2026-12-20: agents also tag and release in the repositories of this project. Making a repository public, and everything outside these repositories, still needs an instruction of its own."
 risk = "A faulty release reaches the organisations that adopt the bases."
@@ -10,6 +11,11 @@ approver = "Owner"
 granted = 2026-12-20
 
 [[explanation]]
-rule = "DEP-1"
+rule = "CODE-3"
 scope = ["*"]
-reason = "No update service runs in these repositories yet; pins are raised by hand with each release."
+reason = "The gate lints Nix, shell and Python and formats Nix. The few JavaScript files have no linter, and Python and shell no formatter: one would rewrite every file once without finding a mistake (decision 0040)."
+
+[[explanation]]
+rule = "DOC-6"
+scope = ["*"]
+reason = "The table in each README names every document of docs/, so an index in docs/ would only repeat it."

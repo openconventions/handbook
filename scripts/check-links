@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Requests every outside link in the pages of all repositories of the project. Needs network, so it is
+# no part of the gate, which checks links offline. Run inside the dev shell.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+folder="$(mktemp -d)"
+trap 'rm -rf "$folder"' EXIT
+for name in .github brand brand-base common design-system-base examples handbook handbook-base \
+  openconventions.github.io; do
+  git clone --quiet --depth 1 "https://github.com/openconventions/$name.git" "$folder/$name"
+done
+cd "$folder"
+lychee --no-progress --scheme https --scheme http --max-retries 3 --accept 200..=299,403,429 \
+  --exclude '^https?://(localhost|([^/]+\.)?example\.(com|org))' \
+  --exclude-path '/(node_modules|external|dist|\.agents|tests)/' './**/*.md' './.github/**/*.md'

@@ -1,5 +1,5 @@
 ---
-status: accepted
+status: "accepted; "below 1.0" means the bases, not `brand`"
 date: 2026-12-22
 ---
 

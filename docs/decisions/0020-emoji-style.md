@@ -1,5 +1,5 @@
 ---
-status: superseded by 0034
+status: "superseded by 0034"
 date: 2026-12-19
 ---
 
