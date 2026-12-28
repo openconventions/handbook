@@ -9,12 +9,13 @@ directories:
       tags:
       - v0.10.0
     path: handbook-base
-  - configDigest: 6b387c8115c54020ad5ef1bf8dee0f37fe211de973df1fc25317623a3d9ec665
+  - configDigest: 3ec80546f5200fbcffe212e19f371cef36a7ec8f84bf46ee6494bf57380fa85c
     git:
-      commitTitle: 'feat: release 1.0.2 (#2)...'
-      sha: bb348ab2a180bcfb62a797792602201a12e6efd0
+      commitTitle: 'docs: terms that say what may be copied, and data free for any
+        use (#9)...'
+      sha: 66128a343541fc7d5b6909fa6a4f3fc7c4c5cbd0
       tags:
-      - v1.0.2
+      - v1.1.0
     path: brand
   - directory: {}
     path: handbook
