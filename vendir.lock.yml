@@ -1,13 +1,13 @@
 apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
-  - configDigest: ee114e636c9e07b35780d3bf3d365fe52722e8a462c2cd2653be3e6fd0517acc
+  - configDigest: 702e31d1a13d86dbf6f2b1d9fc3895c935996019a448b9ff50c24f4531b1e2d5
     git:
-      commitTitle: 'fix: close gaps in the checks of the kit and in automatic merging
-        (#16)...'
-      sha: a2624949642dcf74831218cbd284b1ed5e27150d
+      commitTitle: 'feat: cover unseen security fixes, backups and compromised keys
+        (0.11.0) (#20)...'
+      sha: f0c5d4624f3ff520cda128ca8e4d654670d7e9b4
       tags:
-      - v0.10.0
+      - v0.11.0
     path: handbook-base
   - configDigest: 3ec80546f5200fbcffe212e19f371cef36a7ec8f84bf46ee6494bf57380fa85c
     git:
